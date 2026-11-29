@@ -6,10 +6,10 @@ const SOURCES = [
   { id: 'circuit', label: 'Circuits', key: ['circuit_id'] },
   { id: 'team', label: 'Teams', key: ['team_id'] },
   { id: 'driver', label: 'Drivers', key: ['driver_id'] },
-  { id: 'grand_prix', label: 'Grands Prix', key: ['grand_prix_id'] },
+  { id: 'grand_prix', label: 'Races', key: ['grand_prix_id'] },
   { id: 'vehicle', label: 'Vehicles', key: ['vehicle_id'] },
-  { id: 'employ', label: 'Driver Contracts', key: ['team_id', 'driver_id', 'start_date'] },
-  { id: 'engine_supplier', label: 'Engine Suppliers', key: ['team_id', 'year'] },
+  { id: 'employ', label: 'Contracts', key: ['team_id', 'driver_id', 'start_date'] },
+  { id: 'engine_supplier', label: 'Engines', key: ['team_id', 'year'] },
   { id: 'grand_prix_result', label: 'Results', key: ['grand_prix_id', 'driver_id'] },
 ];
 
