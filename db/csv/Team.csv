@@ -1,0 +1,180 @@
+TeamID,Name,PrincipalFirstName,PrincipalLastName,FoundedYear,Country,City
+1,Adams,Claire,Delacroix,1950,United States of America,Mooresville
+2,AFM,Thomas,Laurent,1952,Germany,Nürburg
+3,AGS,Julia,Lindqvist,1986,France,Magny-Cours
+4,Alfa Romeo,Alan,Brenner,1950,Italy,Bologna
+5,Alfa Special,Ken,Hartley,1963,South Africa,East London
+6,AlphaTauri,Stefan,Laurent,2020,Italy,Varano
+7,Alpine,Stefan,Okafor,2021,France,Enstone
+8,Alta,Anna,Lindqvist,1950,United Kingdom,Woking
+9,Amon,James,Whitmore,1974,New Zealand,New Zealand
+10,Andrea Moda,Maria,Harrington,1992,Italy,Milan
+11,Arrows,Stefan,Strand,1978,United Kingdom,Woking
+12,Arzani-Volpini,Peter,Brenner,1955,Italy,Turin
+13,Aston Butterworth,Alan,Hartley,1952,United Kingdom,Coventry
+14,Aston Martin,Klaus,Ferraro,1959,United Kingdom,Silverstone
+15,ATS,Stefan,Harrington,1963,Italy,Monza
+16,ATS,Elena,Delacroix,1978,Germany,Munich
+17,Audi,Sophie,Strand,2026,Germany,Hinwil
+18,Balsa,Jean,Pemberton,1952,Germany,Hockenheim
+19,BAR,Peter,Novak,1999,United Kingdom,Guildford
+20,Behra-Porsche,Giorgio,Rinaldi,1959,Germany,Ingolstadt
+21,Bellasi,Ken,Caldwell,1970,Italy,Milan
+22,Benetton,Luca,Vogel,1986,Italy,Modena
+23,BMW,Jean,Ferraro,1969,Germany,Munich
+24,BMW Sauber,Klaus,Brenner,2006,Germany,Munich
+25,Boro,Ken,Caldwell,1976,Netherlands,Amsterdam
+26,Brabham,Klaus,Garnier,1962,United Kingdom,Guildford
+27,Brawn,Hans,Brenner,2009,United Kingdom,Guildford
+28,BRM,Henri,Ferraro,1951,United Kingdom,Silverstone
+29,Bromme,Thomas,Dupont,1951,United States of America,Charlotte
+30,BRP,Julia,Hartley,1963,United Kingdom,Banbury
+31,Bugatti,Hans,Brenner,1956,France,Viry-Châtillon
+32,Cadillac,Paul,Garnier,2026,United States of America,Fishers
+33,Caterham,Robert,Wexford,2012,Malaysia,Sepang
+34,Christensen,Robert,Moreau,1959,United States of America,Mooresville
+35,Coloni,James,Rinaldi,1987,Italy,Maranello
+36,Connaught,Ken,Laurent,1952,United Kingdom,Northampton
+37,Connew,Maria,Hoffmann,1972,United Kingdom,Oxford
+38,Cooper,Paul,Becker,1950,United Kingdom,Banbury
+39,Dallara,Robert,Whitmore,1988,Italy,Maranello
+40,De Tomaso,Henri,Garnier,1961,Italy,Monza
+41,Deidt,Anna,Russo,1950,United States of America,Los Angeles
+42,Derrington-Francis,Frank,Brenner,1964,United Kingdom,Guildford
+43,Dunn,Yuki,Becker,1957,United States of America,Indianapolis
+44,Eagle,Kate,Hoffmann,1966,United States of America,Torrance
+45,Eifelland,Paul,Garnier,1972,Germany,Stuttgart
+46,Elder,Klaus,Hoffmann,1959,United States of America,Detroit
+47,Emeryson,Michael,Ashford,1956,United Kingdom,Norwich
+48,EMW,Henri,Dupont,1953,Germany,Stuttgart
+49,ENB,Laura,Hartley,1962,Belgium,Nivelles
+50,Ensign,Alan,Wexford,1973,United Kingdom,Coventry
+51,Epperly,Alan,Conti,1955,United States of America,Indianapolis
+52,ERA,Marco,Strand,1950,United Kingdom,Brackley
+53,EuroBrun,Giorgio,Bianchi,1988,Italy,Turin
+54,Ewing,Thomas,Strand,1950,United States of America,Los Angeles
+55,Ferguson,Yuki,Moreau,1961,United Kingdom,Woking
+56,Ferrari,Carlo,Strand,1950,Italy,Maranello
+57,Fittipaldi,Carlo,Keller,1975,Brazil,São Paulo
+58,Fondmetal,Henri,Okafor,1991,Italy,Bologna
+59,Footwork,Ken,Vogel,1991,United Kingdom,Slough
+60,Force India,Klaus,Garnier,2008,India,Greater Noida
+61,Forti,Ken,Delacroix,1995,Italy,Faenza
+62,Frank Williams Racing Cars,Peter,Laurent,1975,United Kingdom,Oxford
+63,Frazer-Nash,Claire,Rinaldi,1952,United Kingdom,Slough
+64,Gilby,Yuki,Vogel,1961,United Kingdom,Silverstone
+65,Gordini,Elena,Ferraro,1952,France,Le Mans
+66,Greifzu,Julia,Hoffmann,1953,Germany,Stuttgart
+67,Haas,John,Wexford,2016,United States of America,Kannapolis
+68,Hall,James,Novak,1951,United States of America,Mooresville
+69,Heck,David,Laurent,1952,Germany,Cologne
+70,Hesketh,Giorgio,Hoffmann,1974,United Kingdom,Guildford
+71,Hill,Elena,Pemberton,1975,United Kingdom,Norwich
+72,Honda,Paul,Harrington,1964,Japan,Sakura
+73,HRT,David,Whitmore,2010,Spain,Montmeló
+74,HWM,Michael,Sato,1951,United Kingdom,Slough
+75,Iso-Marlboro,Robert,Vogel,1973,United Kingdom,Banbury
+76,Jaguar,Claire,Lambert,2000,United Kingdom,Brackley
+77,JBW,Elena,Hoffmann,1959,United Kingdom,Oxford
+78,Jordan,Carlo,Brenner,1991,Ireland,Ireland
+79,Kick Sauber,Elena,Garnier,2024,Switzerland,Geneva
+80,Klenk,Michael,Bianchi,1954,Germany,Hockenheim
+81,Kojima,Luca,Brenner,1976,Japan,Tokyo
+82,Krakau,Jean,Whitmore,1952,Germany,Nürburg
+83,Kurtis Kraft,John,Bianchi,1950,United States of America,Indianapolis
+84,Kuzma,James,Vogel,1951,United States of America,Detroit
+85,Lancia,David,Lindqvist,1954,Italy,Turin
+86,Langley,Alan,Brenner,1950,United States of America,Charlotte
+87,Larrousse,Claire,Laurent,1993,France,Clermont-Ferrand
+88,LDS,Michael,Ashford,1962,South Africa,East London
+89,LEC,Peter,Wexford,1977,United Kingdom,Norwich
+90,Lesovsky,Michael,Novak,1950,United States of America,Detroit
+91,Leyton House,Ken,Whitmore,1990,United Kingdom,Coventry
+92,Ligier,Yuki,Laurent,1976,France,Clermont-Ferrand
+93,Lola,Elena,Bianchi,1962,United Kingdom,Northampton
+94,Lotus,Stefan,Marchetti,1958,United Kingdom,Woking
+95,Lotus,Julia,Sato,2012,United Kingdom,Coventry
+96,Lotus Racing,Michael,Strand,2010,Malaysia,Sepang
+97,Lyncar,Laura,Laurent,1975,United Kingdom,Guildford
+98,Maki,Peter,Marchetti,1975,Japan,Tokyo
+99,Manor,Henri,Hartley,2016,United Kingdom,Northampton
+100,March,Ken,Strand,1970,United Kingdom,Guildford
+101,Marchese,Robert,Marchetti,1950,United States of America,Detroit
+102,Martini,Klaus,Garnier,1978,France,Paris
+103,Marussia,James,Strand,2012,United Kingdom,Norwich
+104,Maserati,Anna,Whitmore,1950,Italy,Faenza
+105,Matra,Henri,Novak,1966,France,Paris
+106,McLaren,Peter,Sato,1966,United Kingdom,Woking
+107,Mercedes,Hans,Lambert,1954,Germany,Brackley
+108,Merzario,Elena,Okafor,1978,Italy,Maranello
+109,Meskowski,Sophie,Conti,1960,United States of America,Mooresville
+110,Midland,Giorgio,Delacroix,2006,Russia,Sirius
+111,Minardi,Stefan,Rinaldi,1985,Italy,Maranello
+112,Modena,Maria,Whitmore,1991,Italy,Maranello
+113,Moore,Luca,Okafor,1950,United States of America,Mooresville
+114,Nacke,Sophie,Conti,1952,Germany,Nürburg
+115,Nichels,Sophie,Hartley,1950,United States of America,Mooresville
+116,Olson,Hans,Conti,1950,United States of America,Mooresville
+117,Onyx,Luca,Brenner,1989,United Kingdom,Guildford
+118,O.S.C.A.,Kate,Brenner,1951,Italy,Monza
+119,Osella,Hans,Ashford,1980,Italy,Maranello
+120,Pacific,Hans,Russo,1994,United Kingdom,Brackley
+121,Pankratz,Hans,Whitmore,1954,United States of America,Mooresville
+122,Parnelli,David,Lambert,1974,United States of America,Indianapolis
+123,Pawl,Henri,Sato,1951,United States of America,Los Angeles
+124,Penske,Peter,Garnier,1974,United States of America,Indianapolis
+125,Phillips,Carlo,Vogel,1954,United States of America,Los Angeles
+126,Politoys,John,Sato,1972,United Kingdom,Banbury
+127,Porsche,Julia,Conti,1957,Germany,Munich
+128,Prost,Elena,Novak,1997,France,Viry-Châtillon
+129,Protos,Stefan,Okafor,1967,United Kingdom,Slough
+130,Racing Bulls,Michael,Harrington,2025,Italy,Faenza
+131,Racing Point,Giorgio,Moreau,2019,United Kingdom,Slough
+132,Rae,Jean,Russo,1950,United States of America,Charlotte
+133,RAM,David,Garnier,1983,United Kingdom,Guildford
+134,RB,Elena,Rinaldi,2024,Italy,Monza
+135,Rebaque,Michael,Wexford,1979,Mexico,Mexico City
+136,Red Bull,Yuki,Laurent,2005,Austria,Milton Keynes
+137,Reif,Elena,Strand,1952,Germany,Hockenheim
+138,Renault,Michael,Becker,1977,France,Clermont-Ferrand
+139,Rial,Paul,Brenner,1988,Germany,Nürburg
+140,Sauber,Ken,Caldwell,1993,Switzerland,Bern
+141,Scarab,Paul,Brenner,1960,United States of America,Detroit
+142,Schroeder,Ken,Becker,1951,United States of America,Detroit
+143,Scirocco,Marco,Becker,1963,United Kingdom,Oxford
+144,Shadow,Ken,Harrington,1973,United Kingdom,Slough
+145,Shannon,Ken,Russo,1966,United Kingdom,Brackley
+146,Sherman,Ken,Wexford,1951,United States of America,Mooresville
+147,Simca-Gordini,Sophie,Hartley,1950,France,Le Mans
+148,Simtek,Maria,Becker,1994,United Kingdom,Northampton
+149,Snowberger,John,Fontaine,1950,United States of America,Mooresville
+150,Spirit,Maria,Dupont,1983,United Kingdom,Guildford
+151,Spyker,Marco,Hoffmann,2007,Netherlands,Amsterdam
+152,Stebro,Michael,Lambert,1963,Canada,Mont-Tremblant
+153,Stevens,Alan,Caldwell,1950,United States of America,Torrance
+154,Stewart,Thomas,Conti,1997,United Kingdom,Coventry
+155,Super Aguri,Laura,Wexford,2006,Japan,Sakura
+156,Surtees,John,Moreau,1970,United Kingdom,Coventry
+157,Sutton,Yuki,Becker,1959,United States of America,Los Angeles
+158,Talbot-Lago,Carlo,Hoffmann,1950,France,Le Mans
+159,Tec-Mec,Julia,Vogel,1959,United States of America,Charlotte
+160,Tecno,Peter,Sato,1969,Italy,Milan
+161,Theodore,Robert,Whitmore,1978,Hong Kong,Hong Kong
+162,Token,Henri,Lambert,1974,United Kingdom,Oxford
+163,Toleman,Pierre,Novak,1981,United Kingdom,Slough
+164,Toro Rosso,Carlo,Delacroix,2006,Italy,Faenza
+165,Toyota,Thomas,Delacroix,2002,Japan,Sakura
+166,Trevis,Stefan,Dupont,1951,United States of America,Indianapolis
+167,Trojan,Klaus,Dupont,1974,United Kingdom,Coventry
+168,Turner,Frank,Bianchi,1953,United States of America,Indianapolis
+169,Tyrrell,Kate,Vogel,1970,United Kingdom,Slough
+170,Vanwall,Ken,Ferraro,1954,United Kingdom,Norwich
+171,Venturi,Alan,Fontaine,1992,France,Paris
+172,Veritas,Luca,Hoffmann,1951,Germany,Munich
+173,Virgin,Julia,Bianchi,2010,United Kingdom,Woking
+174,Watson,Sophie,Rinaldi,1950,United States of America,Torrance
+175,Wetteroth,Klaus,Fontaine,1950,United States of America,Torrance
+176,Williams,Carlo,Becker,1978,United Kingdom,Grove
+177,Wolf,David,Okafor,1977,Canada,Mont-Tremblant
+178,Wolf-Williams,Maria,Hartley,1976,United Kingdom,Woking
+179,Zakspeed,Giorgio,Wexford,1985,Germany,Ingolstadt

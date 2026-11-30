@@ -1,0 +1,79 @@
+CircuitID,Name,Type,LengthPerLap,NumberOfTurns,Country,City,LapRecord
+1,Adelaide,Street,3.78,16,Australia,Adelaide,1:15.381
+2,Aida,Permanent,3.703,13,Japan,Aida,1:14.023
+3,Ain-Diab,Hybrid,7.618,18,Morocco,Casablanca,2:22.500
+4,Aintree,Hybrid,4.828,8,United Kingdom,Aintree,1:55.000
+5,Anderstorp Raceway,Permanent,4.031,8,Sweden,Anderstorp,1:24.836
+6,Americas,Permanent,5.513,20,United States of America,Austin,1:36.169
+7,AVUS,Hybrid,8.3,4,Germany,Berlin,2:04.500
+8,Bahrain,Permanent,5.412,15,Bahrain,Sakhir,1:30.252
+9,Baku,Street,6.003,20,Azerbaijan,Baku,1:43.009
+10,Brands Hatch,Permanent,4.207,9,United Kingdom,Fawkham,1:09.593
+11,Bremgarten,Hybrid,7.28,13,Switzerland,Bern,2:39.700
+12,Buddh,Permanent,5.125,16,India,Greater Noida,1:27.249
+13,Juan y Oscar Gálvez,Permanent,4.259,19,Argentina,Buenos Aires,1:27.981
+14,Bugatti,Permanent,4.185,14,France,Le Mans,1:36.700
+15,Caesars Palace,Street,3.65,14,United States of America,Las Vegas,1:19.639
+16,Catalunya,Permanent,4.657,14,Spain,Montmeló,1:15.743
+17,Charade,Hybrid,8.055,48,France,Clermont-Ferrand,2:53.900
+18,Fair Park,Street,3.901,23,United States of America,Dallas,1:45.353
+19,Detroit,Street,4.023,22,United States of America,Detroit,1:40.464
+20,Dijon-Prenois,Permanent,3.801,12,France,Dijon,1:05.257
+21,Donington Park,Permanent,4.023,12,United Kingdom,Leicestershire,1:18.029
+22,Prince George,Permanent,3.92,9,South Africa,East London,1:27.600
+23,Estoril,Permanent,4.36,13,Portugal,Estoril,1:22.446
+24,Fuji,Permanent,4.563,16,Japan,Oyama,1:18.426
+25,Hockenheimring,Permanent,4.574,17,Germany,Hockenheim,1:13.780
+26,Hungaroring,Permanent,4.381,14,Hungary,Budapest,1:16.627
+27,Enzo e Dino Ferrari,Permanent,4.909,19,Italy,Imola,1:15.484
+28,Indianapolis,Permanent,4.192,13,United States of America,Indianapolis,1:10.399
+29,José Carlos Pace,Permanent,4.309,15,Brazil,São Paulo,1:10.540
+30,İstanbul Park,Permanent,5.338,14,Turkey,Istanbul,1:24.770
+31,Nelson Piquet,Permanent,5.031,11,Brazil,Rio de Janeiro,1:32.507
+32,Jarama,Permanent,3.314,14,Spain,Madrid,1:17.818
+33,Jeddah,Street,6.174,27,Saudi Arabia,Jeddah,1:30.734
+34,Jerez,Permanent,4.428,15,Spain,Jerez de la Frontera,1:23.135
+35,Kyalami,Permanent,4.261,13,South Africa,Midrand,1:17.578
+36,Las Vegas,Street,6.201,17,United States of America,Las Vegas,1:33.365
+37,Long Beach,Street,3.275,18,United States of America,Long Beach,1:28.330
+38,Lusail,Permanent,5.419,16,Qatar,Lusail,1:22.384
+39,Madring,Street,5.416,22,Spain,Madrid,1:35.587
+40,Magny-Cours,Permanent,4.411,17,France,Nevers,1:15.377
+41,Marina Bay,Street,4.927,19,Singapore,Singapore,1:33.808
+42,Albert Park,Street,5.278,14,Australia,Melbourne,1:19.813
+43,Hermanos Rodríguez,Permanent,4.304,17,Mexico,Mexico City,1:17.774
+44,Miami,Street,5.412,19,United States of America,Miami Gardens,1:29.708
+45,Monaco,Street,3.337,19,Monaco,Monte Carlo,1:12.909
+46,Monsanto,Street,5.44,9,Portugal,Lisbon,2:05.070
+47,Mont-Tremblant,Permanent,4.265,15,Canada,Mont-Tremblant,1:32.200
+48,Montjuïc,Street,3.791,12,Spain,Barcelona,1:23.800
+49,Gilles Villeneuve,Street,4.361,14,Canada,Montreal,1:13.078
+50,Monza,Permanent,5.793,11,Italy,Monza,1:20.901
+51,Mosport,Permanent,3.957,10,Canada,Bowmanville,1:13.299
+52,Mugello,Permanent,5.245,15,Italy,Scarperia e San Piero,1:18.833
+53,Nivelles-Baulers,Permanent,3.724,7,Belgium,Nivelles,1:11.310
+54,Nürburgring,Permanent,5.148,15,Germany,Nürburg,1:28.139
+55,Paul Ricard,Permanent,5.842,15,France,Le Castellet,1:32.740
+56,Pedralbes,Street,6.316,6,Spain,Barcelona,2:16.930
+57,Pescara,Hybrid,25.579,24,Italy,Pescara,9:44.600
+58,Phoenix,Street,3.721,15,United States of America,Phoenix,1:26.758
+59,Portimão,Permanent,4.653,15,Portugal,Portimão,1:18.750
+60,Boavista,Street,7.406,19,Portugal,Porto,2:27.530
+61,Reims-Gueux,Hybrid,8.302,7,France,Reims,2:11.300
+62,Riverside,Permanent,5.271,9,United States of America,Riverside,1:56.300
+63,Rouen-Les-Essarts,Hybrid,6.542,12,France,Rouen,2:11.400
+64,Sebring,Hybrid,8.36,17,United States of America,Sebring,3:05.000
+65,Sepang,Permanent,5.543,15,Malaysia,Sepang,1:34.080
+66,Shanghai,Permanent,5.451,16,China,Shanghai,1:32.238
+67,Silverstone,Permanent,5.891,18,United Kingdom,Silverstone,1:27.097
+68,Sirius,Hybrid,5.848,18,Russia,Sirius,1:35.761
+69,Spa-Francorchamps,Permanent,7.004,19,Belgium,Spa,1:44.701
+70,Red Bull Ring,Permanent,4.326,10,Austria,Spielberg,1:05.619
+71,Suzuka,Permanent,5.807,18,Japan,Suzuka,1:30.965
+72,Valencia,Street,5.419,25,Spain,Valencia,1:38.683
+73,Watkins Glen,Permanent,5.435,11,United States of America,Watkins Glen,1:34.068
+74,Yas Marina,Permanent,5.281,16,United Arab Emirates,Abu Dhabi,1:25.637
+75,Korea,Permanent,5.615,18,South Korea,Yeongam,1:39.605
+76,Zandvoort,Permanent,4.259,14,Netherlands,Zandvoort,1:11.097
+77,Zeltweg,Hybrid,3.186,4,Austria,Zeltweg,1:10.560
+78,Zolder,Permanent,4.262,15,Belgium,Heusden-Zolder,1:19.294

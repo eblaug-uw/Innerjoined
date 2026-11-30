@@ -1,0 +1,1171 @@
+GrandPrixID,Year,CircuitID,Name,Date,Weather,Laps,Round
+1,1950,67,British Grand Prix,1950-05-13,Dry,70,1
+2,1950,45,Monaco Grand Prix,1950-05-21,Wet,100,2
+3,1950,28,Indianapolis 500,1950-05-30,Dry,138,3
+4,1950,11,Swiss Grand Prix,1950-06-04,Dry,42,4
+5,1950,69,Belgian Grand Prix,1950-06-18,Dry,35,5
+6,1950,61,French Grand Prix,1950-07-02,Dry,64,6
+7,1950,50,Italian Grand Prix,1950-09-03,Dry,80,7
+8,1951,11,Swiss Grand Prix,1951-05-27,Dry,42,1
+9,1951,28,Indianapolis 500,1951-05-30,Dry,200,2
+10,1951,69,Belgian Grand Prix,1951-06-17,Wet,36,3
+11,1951,61,French Grand Prix,1951-07-01,Dry,77,4
+12,1951,67,British Grand Prix,1951-07-14,Dry,90,5
+13,1951,54,German Grand Prix,1951-07-29,Mixed,20,6
+14,1951,50,Italian Grand Prix,1951-09-16,Dry,80,7
+15,1951,56,Spanish Grand Prix,1951-10-28,Dry,70,8
+16,1952,11,Swiss Grand Prix,1952-05-18,Dry,62,1
+17,1952,28,Indianapolis 500,1952-05-30,Wet,200,2
+18,1952,69,Belgian Grand Prix,1952-06-22,Wet,36,3
+19,1952,63,French Grand Prix,1952-07-06,Mixed,77,4
+20,1952,67,British Grand Prix,1952-07-19,Dry,85,5
+21,1952,54,German Grand Prix,1952-08-03,Dry,18,6
+22,1952,76,Dutch Grand Prix,1952-08-17,Dry,90,7
+23,1952,50,Italian Grand Prix,1952-09-07,Dry,80,8
+24,1953,13,Argentine Grand Prix,1953-01-18,Dry,97,1
+25,1953,28,Indianapolis 500,1953-05-30,Wet,200,2
+26,1953,76,Dutch Grand Prix,1953-06-07,Mixed,90,3
+27,1953,69,Belgian Grand Prix,1953-06-21,Wet,36,4
+28,1953,61,French Grand Prix,1953-07-05,Dry,60,5
+29,1953,67,British Grand Prix,1953-07-18,Dry,90,6
+30,1953,54,German Grand Prix,1953-08-02,Mixed,18,7
+31,1953,11,Swiss Grand Prix,1953-08-23,Dry,65,8
+32,1953,50,Italian Grand Prix,1953-09-13,Dry,80,9
+33,1954,13,Argentine Grand Prix,1954-01-17,Wet,87,1
+34,1954,28,Indianapolis 500,1954-05-31,Dry,200,2
+35,1954,69,Belgian Grand Prix,1954-06-20,Wet,36,3
+36,1954,61,French Grand Prix,1954-07-04,Dry,61,4
+37,1954,67,British Grand Prix,1954-07-17,Dry,90,5
+38,1954,54,German Grand Prix,1954-08-01,Dry,22,6
+39,1954,11,Swiss Grand Prix,1954-08-22,Mixed,66,7
+40,1954,50,Italian Grand Prix,1954-09-05,Dry,80,8
+41,1954,56,Spanish Grand Prix,1954-10-24,Dry,80,9
+42,1955,13,Argentine Grand Prix,1955-01-16,Dry,96,1
+43,1955,45,Monaco Grand Prix,1955-05-22,Dry,100,2
+44,1955,28,Indianapolis 500,1955-05-30,Wet,200,3
+45,1955,69,Belgian Grand Prix,1955-06-05,Dry,36,4
+46,1955,76,Dutch Grand Prix,1955-06-19,Dry,100,5
+47,1955,4,British Grand Prix,1955-07-16,Dry,90,6
+48,1955,50,Italian Grand Prix,1955-09-11,Dry,50,7
+49,1956,13,Argentine Grand Prix,1956-01-22,Dry,98,1
+50,1956,45,Monaco Grand Prix,1956-05-13,Wet,100,2
+51,1956,28,Indianapolis 500,1956-05-30,Dry,200,3
+52,1956,69,Belgian Grand Prix,1956-06-03,Dry,36,4
+53,1956,61,French Grand Prix,1956-07-01,Dry,61,5
+54,1956,67,British Grand Prix,1956-07-14,Mixed,101,6
+55,1956,54,German Grand Prix,1956-08-05,Dry,22,7
+56,1956,50,Italian Grand Prix,1956-09-02,Dry,50,8
+57,1957,13,Argentine Grand Prix,1957-01-13,Dry,100,1
+58,1957,45,Monaco Grand Prix,1957-05-19,Dry,105,2
+59,1957,28,Indianapolis 500,1957-05-30,Dry,200,3
+60,1957,63,French Grand Prix,1957-07-07,Dry,77,4
+61,1957,4,British Grand Prix,1957-07-20,Dry,90,5
+62,1957,54,German Grand Prix,1957-08-04,Mixed,22,6
+63,1957,57,Pescara Grand Prix,1957-08-18,Dry,18,7
+64,1957,50,Italian Grand Prix,1957-09-08,Dry,87,8
+65,1958,13,Argentine Grand Prix,1958-01-19,Dry,80,1
+66,1958,45,Monaco Grand Prix,1958-05-18,Dry,100,2
+67,1958,76,Dutch Grand Prix,1958-05-26,Dry,75,3
+68,1958,28,Indianapolis 500,1958-05-30,Mixed,200,4
+69,1958,69,Belgian Grand Prix,1958-06-15,Wet,24,5
+70,1958,61,French Grand Prix,1958-07-06,Dry,50,6
+71,1958,67,British Grand Prix,1958-07-19,Dry,75,7
+72,1958,54,German Grand Prix,1958-08-03,Mixed,15,8
+73,1958,60,Portuguese Grand Prix,1958-08-24,Dry,50,9
+74,1958,50,Italian Grand Prix,1958-09-07,Dry,70,10
+75,1958,3,Moroccan Grand Prix,1958-10-19,Dry,53,11
+76,1959,45,Monaco Grand Prix,1959-05-10,Dry,100,1
+77,1959,28,Indianapolis 500,1959-05-30,Dry,200,2
+78,1959,76,Dutch Grand Prix,1959-05-31,Mixed,75,3
+79,1959,61,French Grand Prix,1959-07-05,Dry,50,4
+80,1959,4,British Grand Prix,1959-07-18,Dry,75,5
+81,1959,7,German Grand Prix,1959-08-02,Mixed,60,6
+82,1959,46,Portuguese Grand Prix,1959-08-23,Dry,62,7
+83,1959,50,Italian Grand Prix,1959-09-13,Wet,72,8
+84,1959,64,United States Grand Prix,1959-12-12,Dry,42,9
+85,1960,13,Argentine Grand Prix,1960-02-07,Dry,80,1
+86,1960,45,Monaco Grand Prix,1960-05-29,Dry,100,2
+87,1960,28,Indianapolis 500,1960-05-30,Dry,200,3
+88,1960,76,Dutch Grand Prix,1960-06-06,Dry,75,4
+89,1960,69,Belgian Grand Prix,1960-06-19,Dry,36,5
+90,1960,61,French Grand Prix,1960-07-03,Dry,50,6
+91,1960,67,British Grand Prix,1960-07-16,Dry,77,7
+92,1960,60,Portuguese Grand Prix,1960-08-14,Dry,55,8
+93,1960,50,Italian Grand Prix,1960-09-04,Dry,50,9
+94,1960,62,United States Grand Prix,1960-11-20,Mixed,75,10
+95,1961,45,Monaco Grand Prix,1961-05-14,Wet,100,1
+96,1961,76,Dutch Grand Prix,1961-05-22,Dry,75,2
+97,1961,69,Belgian Grand Prix,1961-06-18,Dry,30,3
+98,1961,61,French Grand Prix,1961-07-02,Dry,52,4
+99,1961,4,British Grand Prix,1961-07-15,Dry,75,5
+100,1961,54,German Grand Prix,1961-08-06,Dry,15,6
+101,1961,50,Italian Grand Prix,1961-09-10,Dry,43,7
+102,1961,73,United States Grand Prix,1961-10-08,Wet,100,8
+103,1962,76,Dutch Grand Prix,1962-05-20,Dry,80,1
+104,1962,45,Monaco Grand Prix,1962-06-03,Dry,100,2
+105,1962,69,Belgian Grand Prix,1962-06-17,Dry,32,3
+106,1962,63,French Grand Prix,1962-07-08,Dry,54,4
+107,1962,4,British Grand Prix,1962-07-21,Dry,75,5
+108,1962,54,German Grand Prix,1962-08-05,Wet,15,6
+109,1962,50,Italian Grand Prix,1962-09-16,Dry,86,7
+110,1962,73,United States Grand Prix,1962-10-07,Dry,100,8
+111,1962,22,South African Grand Prix,1962-12-29,Dry,82,9
+112,1963,45,Monaco Grand Prix,1963-05-26,Dry,100,1
+113,1963,69,Belgian Grand Prix,1963-06-09,Mixed,32,2
+114,1963,76,Dutch Grand Prix,1963-06-23,Dry,80,3
+115,1963,61,French Grand Prix,1963-06-30,Dry,53,4
+116,1963,67,British Grand Prix,1963-07-20,Wet,82,5
+117,1963,54,German Grand Prix,1963-08-04,Dry,15,6
+118,1963,50,Italian Grand Prix,1963-09-08,Dry,86,7
+119,1963,73,United States Grand Prix,1963-10-06,Dry,110,8
+120,1963,43,Mexican Grand Prix,1963-10-27,Dry,65,9
+121,1963,22,South African Grand Prix,1963-12-28,Mixed,85,10
+122,1964,45,Monaco Grand Prix,1964-05-10,Dry,100,1
+123,1964,76,Dutch Grand Prix,1964-05-24,Dry,80,2
+124,1964,69,Belgian Grand Prix,1964-06-14,Wet,32,3
+125,1964,63,French Grand Prix,1964-06-28,Dry,57,4
+126,1964,10,British Grand Prix,1964-07-11,Mixed,80,5
+127,1964,54,German Grand Prix,1964-08-02,Dry,15,6
+128,1964,77,Austrian Grand Prix,1964-08-23,Dry,105,7
+129,1964,50,Italian Grand Prix,1964-09-06,Dry,78,8
+130,1964,73,United States Grand Prix,1964-10-04,Dry,110,9
+131,1964,43,Mexican Grand Prix,1964-10-25,Dry,65,10
+132,1965,22,South African Grand Prix,1965-01-01,Dry,85,1
+133,1965,45,Monaco Grand Prix,1965-05-30,Dry,100,2
+134,1965,69,Belgian Grand Prix,1965-06-13,Dry,32,3
+135,1965,17,French Grand Prix,1965-06-27,Dry,40,4
+136,1965,67,British Grand Prix,1965-07-10,Mixed,80,5
+137,1965,76,Dutch Grand Prix,1965-07-18,Mixed,80,6
+138,1965,54,German Grand Prix,1965-08-01,Wet,15,7
+139,1965,50,Italian Grand Prix,1965-09-12,Wet,76,8
+140,1965,73,United States Grand Prix,1965-10-03,Dry,110,9
+141,1965,43,Mexican Grand Prix,1965-10-24,Dry,65,10
+142,1966,45,Monaco Grand Prix,1966-05-22,Dry,100,1
+143,1966,69,Belgian Grand Prix,1966-06-12,Mixed,28,2
+144,1966,61,French Grand Prix,1966-07-03,Wet,48,3
+145,1966,10,British Grand Prix,1966-07-16,Dry,80,4
+146,1966,76,Dutch Grand Prix,1966-07-24,Dry,90,5
+147,1966,54,German Grand Prix,1966-08-07,Dry,15,6
+148,1966,50,Italian Grand Prix,1966-09-04,Dry,68,7
+149,1966,73,United States Grand Prix,1966-10-02,Dry,108,8
+150,1966,43,Mexican Grand Prix,1966-10-23,Dry,65,9
+151,1967,35,South African Grand Prix,1967-01-02,Dry,80,1
+152,1967,45,Monaco Grand Prix,1967-05-07,Dry,100,2
+153,1967,76,Dutch Grand Prix,1967-06-04,Wet,90,3
+154,1967,69,Belgian Grand Prix,1967-06-18,Dry,28,4
+155,1967,14,French Grand Prix,1967-07-02,Dry,80,5
+156,1967,67,British Grand Prix,1967-07-15,Dry,80,6
+157,1967,54,German Grand Prix,1967-08-06,Mixed,15,7
+158,1967,51,Canadian Grand Prix,1967-08-27,Wet,90,8
+159,1967,50,Italian Grand Prix,1967-09-10,Dry,68,9
+160,1967,73,United States Grand Prix,1967-10-01,Dry,108,10
+161,1967,43,Mexican Grand Prix,1967-10-22,Dry,65,11
+162,1968,35,South African Grand Prix,1968-01-01,Mixed,80,1
+163,1968,32,Spanish Grand Prix,1968-05-12,Dry,90,2
+164,1968,45,Monaco Grand Prix,1968-05-26,Dry,80,3
+165,1968,69,Belgian Grand Prix,1968-06-09,Wet,28,4
+166,1968,76,Dutch Grand Prix,1968-06-23,Dry,90,5
+167,1968,63,French Grand Prix,1968-07-07,Dry,60,6
+168,1968,10,British Grand Prix,1968-07-20,Dry,80,7
+169,1968,54,German Grand Prix,1968-08-04,Wet,14,8
+170,1968,50,Italian Grand Prix,1968-09-08,Dry,68,9
+171,1968,47,Canadian Grand Prix,1968-09-22,Dry,90,10
+172,1968,73,United States Grand Prix,1968-10-06,Dry,108,11
+173,1968,43,Mexican Grand Prix,1968-11-03,Dry,65,12
+174,1969,35,South African Grand Prix,1969-03-01,Mixed,80,1
+175,1969,48,Spanish Grand Prix,1969-05-04,Dry,90,2
+176,1969,45,Monaco Grand Prix,1969-05-18,Wet,80,3
+177,1969,76,Dutch Grand Prix,1969-06-21,Dry,90,4
+178,1969,17,French Grand Prix,1969-07-06,Dry,38,5
+179,1969,67,British Grand Prix,1969-07-19,Dry,84,6
+180,1969,54,German Grand Prix,1969-08-03,Dry,14,7
+181,1969,50,Italian Grand Prix,1969-09-07,Wet,68,8
+182,1969,51,Canadian Grand Prix,1969-09-20,Dry,90,9
+183,1969,73,United States Grand Prix,1969-10-05,Dry,108,10
+184,1969,43,Mexican Grand Prix,1969-10-19,Mixed,65,11
+185,1970,35,South African Grand Prix,1970-03-07,Dry,80,1
+186,1970,32,Spanish Grand Prix,1970-04-19,Dry,90,2
+187,1970,45,Monaco Grand Prix,1970-05-10,Dry,80,3
+188,1970,69,Belgian Grand Prix,1970-06-07,Dry,28,4
+189,1970,76,Dutch Grand Prix,1970-06-21,Mixed,80,5
+190,1970,17,French Grand Prix,1970-07-05,Dry,38,6
+191,1970,10,British Grand Prix,1970-07-18,Dry,80,7
+192,1970,25,German Grand Prix,1970-08-02,Dry,50,8
+193,1970,70,Austrian Grand Prix,1970-08-16,Dry,60,9
+194,1970,50,Italian Grand Prix,1970-09-06,Wet,68,10
+195,1970,47,Canadian Grand Prix,1970-09-20,Dry,90,11
+196,1970,73,United States Grand Prix,1970-10-04,Wet,108,12
+197,1970,43,Mexican Grand Prix,1970-10-25,Dry,65,13
+198,1971,35,South African Grand Prix,1971-03-06,Dry,79,1
+199,1971,48,Spanish Grand Prix,1971-04-18,Dry,75,2
+200,1971,45,Monaco Grand Prix,1971-05-23,Dry,80,3
+201,1971,76,Dutch Grand Prix,1971-06-20,Wet,70,4
+202,1971,55,French Grand Prix,1971-07-04,Mixed,55,5
+203,1971,67,British Grand Prix,1971-07-17,Dry,68,6
+204,1971,54,German Grand Prix,1971-08-01,Mixed,12,7
+205,1971,70,Austrian Grand Prix,1971-08-15,Dry,54,8
+206,1971,50,Italian Grand Prix,1971-09-05,Dry,55,9
+207,1971,51,Canadian Grand Prix,1971-09-19,Dry,64,10
+208,1971,73,United States Grand Prix,1971-10-03,Dry,59,11
+209,1972,13,Argentine Grand Prix,1972-01-23,Mixed,95,1
+210,1972,35,South African Grand Prix,1972-03-04,Dry,79,2
+211,1972,32,Spanish Grand Prix,1972-05-01,Dry,90,3
+212,1972,45,Monaco Grand Prix,1972-05-14,Dry,80,4
+213,1972,53,Belgian Grand Prix,1972-06-04,Dry,85,5
+214,1972,17,French Grand Prix,1972-07-02,Dry,38,6
+215,1972,10,British Grand Prix,1972-07-15,Dry,76,7
+216,1972,54,German Grand Prix,1972-07-30,Dry,14,8
+217,1972,70,Austrian Grand Prix,1972-08-13,Dry,54,9
+218,1972,50,Italian Grand Prix,1972-09-10,Dry,55,10
+219,1972,51,Canadian Grand Prix,1972-09-24,Dry,80,11
+220,1972,73,United States Grand Prix,1972-10-08,Dry,59,12
+221,1973,13,Argentine Grand Prix,1973-01-28,Dry,96,1
+222,1973,29,Brazilian Grand Prix,1973-02-11,Dry,40,2
+223,1973,35,South African Grand Prix,1973-03-03,Dry,79,3
+224,1973,48,Spanish Grand Prix,1973-04-29,Dry,75,4
+225,1973,78,Belgian Grand Prix,1973-05-20,Dry,70,5
+226,1973,45,Monaco Grand Prix,1973-06-03,Mixed,78,6
+227,1973,5,Swedish Grand Prix,1973-06-17,Dry,80,7
+228,1973,55,French Grand Prix,1973-07-01,Dry,54,8
+229,1973,67,British Grand Prix,1973-07-14,Dry,67,9
+230,1973,76,Dutch Grand Prix,1973-07-29,Mixed,72,10
+231,1973,54,German Grand Prix,1973-08-05,Wet,14,11
+232,1973,70,Austrian Grand Prix,1973-08-19,Dry,54,12
+233,1973,50,Italian Grand Prix,1973-09-09,Dry,55,13
+234,1973,51,Canadian Grand Prix,1973-09-23,Mixed,80,14
+235,1973,73,United States Grand Prix,1973-10-07,Dry,59,15
+236,1974,13,Argentine Grand Prix,1974-01-13,Dry,53,1
+237,1974,29,Brazilian Grand Prix,1974-01-27,Dry,32,2
+238,1974,35,South African Grand Prix,1974-03-30,Mixed,78,3
+239,1974,32,Spanish Grand Prix,1974-04-28,Mixed,84,4
+240,1974,53,Belgian Grand Prix,1974-05-12,Dry,85,5
+241,1974,45,Monaco Grand Prix,1974-05-26,Wet,78,6
+242,1974,5,Swedish Grand Prix,1974-06-09,Mixed,80,7
+243,1974,76,Dutch Grand Prix,1974-06-23,Dry,75,8
+244,1974,20,French Grand Prix,1974-07-07,Wet,80,9
+245,1974,10,British Grand Prix,1974-07-20,Dry,75,10
+246,1974,54,German Grand Prix,1974-08-04,Wet,14,11
+247,1974,70,Austrian Grand Prix,1974-08-18,Wet,54,12
+248,1974,50,Italian Grand Prix,1974-09-08,Dry,52,13
+249,1974,51,Canadian Grand Prix,1974-09-22,Mixed,80,14
+250,1974,73,United States Grand Prix,1974-10-06,Dry,59,15
+251,1975,13,Argentine Grand Prix,1975-01-12,Dry,53,1
+252,1975,29,Brazilian Grand Prix,1975-01-26,Dry,40,2
+253,1975,35,South African Grand Prix,1975-03-01,Mixed,78,3
+254,1975,48,Spanish Grand Prix,1975-04-27,Dry,29,4
+255,1975,45,Monaco Grand Prix,1975-05-11,Dry,75,5
+256,1975,78,Belgian Grand Prix,1975-05-25,Dry,70,6
+257,1975,5,Swedish Grand Prix,1975-06-08,Dry,80,7
+258,1975,76,Dutch Grand Prix,1975-06-22,Dry,75,8
+259,1975,55,French Grand Prix,1975-07-06,Dry,54,9
+260,1975,67,British Grand Prix,1975-07-19,Dry,56,10
+261,1975,54,German Grand Prix,1975-08-03,Dry,14,11
+262,1975,70,Austrian Grand Prix,1975-08-17,Dry,29,12
+263,1975,50,Italian Grand Prix,1975-09-07,Dry,52,13
+264,1975,73,United States Grand Prix,1975-10-05,Wet,59,14
+265,1976,29,Brazilian Grand Prix,1976-01-25,Wet,40,1
+266,1976,35,South African Grand Prix,1976-03-06,Dry,78,2
+267,1976,37,United States Grand Prix West,1976-03-28,Dry,80,3
+268,1976,32,Spanish Grand Prix,1976-05-02,Dry,75,4
+269,1976,78,Belgian Grand Prix,1976-05-16,Dry,70,5
+270,1976,45,Monaco Grand Prix,1976-05-30,Dry,78,6
+271,1976,5,Swedish Grand Prix,1976-06-13,Dry,72,7
+272,1976,55,French Grand Prix,1976-07-04,Dry,54,8
+273,1976,10,British Grand Prix,1976-07-18,Dry,76,9
+274,1976,54,German Grand Prix,1976-08-01,Dry,14,10
+275,1976,70,Austrian Grand Prix,1976-08-15,Dry,54,11
+276,1976,76,Dutch Grand Prix,1976-08-29,Mixed,75,12
+277,1976,50,Italian Grand Prix,1976-09-12,Dry,52,13
+278,1976,51,Canadian Grand Prix,1976-10-03,Wet,80,14
+279,1976,73,United States Grand Prix,1976-10-10,Dry,59,15
+280,1976,24,Japanese Grand Prix,1976-10-24,Wet,73,16
+281,1977,13,Argentine Grand Prix,1977-01-09,Dry,53,1
+282,1977,29,Brazilian Grand Prix,1977-01-23,Dry,40,2
+283,1977,35,South African Grand Prix,1977-03-05,Dry,78,3
+284,1977,37,United States Grand Prix West,1977-04-03,Dry,80,4
+285,1977,32,Spanish Grand Prix,1977-05-08,Dry,75,5
+286,1977,45,Monaco Grand Prix,1977-05-22,Dry,76,6
+287,1977,78,Belgian Grand Prix,1977-06-05,Dry,70,7
+288,1977,5,Swedish Grand Prix,1977-06-19,Dry,72,8
+289,1977,20,French Grand Prix,1977-07-03,Dry,80,9
+290,1977,67,British Grand Prix,1977-07-16,Mixed,68,10
+291,1977,25,German Grand Prix,1977-07-31,Dry,47,11
+292,1977,70,Austrian Grand Prix,1977-08-14,Mixed,54,12
+293,1977,76,Dutch Grand Prix,1977-08-28,Mixed,75,13
+294,1977,50,Italian Grand Prix,1977-09-11,Dry,52,14
+295,1977,73,United States Grand Prix,1977-10-02,Dry,59,15
+296,1977,51,Canadian Grand Prix,1977-10-09,Dry,80,16
+297,1977,24,Japanese Grand Prix,1977-10-23,Mixed,73,17
+298,1978,13,Argentine Grand Prix,1978-01-15,Dry,52,1
+299,1978,31,Brazilian Grand Prix,1978-01-29,Dry,63,2
+300,1978,35,South African Grand Prix,1978-03-04,Dry,78,3
+301,1978,37,United States Grand Prix West,1978-04-02,Dry,80,4
+302,1978,45,Monaco Grand Prix,1978-05-07,Mixed,75,5
+303,1978,78,Belgian Grand Prix,1978-05-21,Dry,70,6
+304,1978,32,Spanish Grand Prix,1978-06-04,Wet,75,7
+305,1978,5,Swedish Grand Prix,1978-06-17,Dry,70,8
+306,1978,55,French Grand Prix,1978-07-02,Mixed,54,9
+307,1978,10,British Grand Prix,1978-07-16,Dry,76,10
+308,1978,25,German Grand Prix,1978-07-30,Dry,45,11
+309,1978,70,Austrian Grand Prix,1978-08-13,Mixed,54,12
+310,1978,76,Dutch Grand Prix,1978-08-27,Dry,75,13
+311,1978,50,Italian Grand Prix,1978-09-10,Dry,40,14
+312,1978,73,United States Grand Prix,1978-10-01,Dry,59,15
+313,1978,49,Canadian Grand Prix,1978-10-08,Mixed,70,16
+314,1979,13,Argentine Grand Prix,1979-01-21,Dry,53,1
+315,1979,29,Brazilian Grand Prix,1979-02-04,Dry,40,2
+316,1979,35,South African Grand Prix,1979-03-03,Dry,78,3
+317,1979,37,United States Grand Prix West,1979-04-08,Wet,80,4
+318,1979,32,Spanish Grand Prix,1979-04-29,Dry,75,5
+319,1979,78,Belgian Grand Prix,1979-05-13,Mixed,70,6
+320,1979,45,Monaco Grand Prix,1979-05-27,Mixed,76,7
+321,1979,20,French Grand Prix,1979-07-01,Dry,80,8
+322,1979,67,British Grand Prix,1979-07-14,Wet,68,9
+323,1979,25,German Grand Prix,1979-07-29,Dry,45,10
+324,1979,70,Austrian Grand Prix,1979-08-12,Dry,54,11
+325,1979,76,Dutch Grand Prix,1979-08-26,Mixed,75,12
+326,1979,50,Italian Grand Prix,1979-09-09,Dry,50,13
+327,1979,49,Canadian Grand Prix,1979-09-30,Mixed,72,14
+328,1979,73,United States Grand Prix,1979-10-07,Dry,59,15
+329,1980,13,Argentine Grand Prix,1980-01-13,Dry,53,1
+330,1980,29,Brazilian Grand Prix,1980-01-27,Dry,40,2
+331,1980,35,South African Grand Prix,1980-03-01,Wet,78,3
+332,1980,37,United States Grand Prix West,1980-03-30,Mixed,80,4
+333,1980,78,Belgian Grand Prix,1980-05-04,Mixed,72,5
+334,1980,45,Monaco Grand Prix,1980-05-18,Dry,76,6
+335,1980,55,French Grand Prix,1980-06-29,Dry,54,7
+336,1980,10,British Grand Prix,1980-07-13,Wet,76,8
+337,1980,25,German Grand Prix,1980-08-10,Dry,45,9
+338,1980,70,Austrian Grand Prix,1980-08-17,Dry,54,10
+339,1980,76,Dutch Grand Prix,1980-08-31,Mixed,72,11
+340,1980,27,Italian Grand Prix,1980-09-14,Dry,60,12
+341,1980,49,Canadian Grand Prix,1980-09-28,Dry,70,13
+342,1980,73,United States Grand Prix,1980-10-05,Dry,59,14
+343,1981,37,United States Grand Prix West,1981-03-15,Dry,80,1
+344,1981,31,Brazilian Grand Prix,1981-03-29,Dry,62,2
+345,1981,13,Argentine Grand Prix,1981-04-12,Dry,53,3
+346,1981,27,San Marino Grand Prix,1981-05-03,Mixed,60,4
+347,1981,78,Belgian Grand Prix,1981-05-17,Dry,54,5
+348,1981,45,Monaco Grand Prix,1981-05-31,Dry,76,6
+349,1981,32,Spanish Grand Prix,1981-06-21,Dry,80,7
+350,1981,20,French Grand Prix,1981-07-05,Dry,80,8
+351,1981,67,British Grand Prix,1981-07-18,Wet,68,9
+352,1981,25,German Grand Prix,1981-08-02,Dry,45,10
+353,1981,70,Austrian Grand Prix,1981-08-16,Dry,53,11
+354,1981,76,Dutch Grand Prix,1981-08-30,Dry,72,12
+355,1981,50,Italian Grand Prix,1981-09-13,Dry,52,13
+356,1981,49,Canadian Grand Prix,1981-09-27,Dry,63,14
+357,1981,15,Caesars Palace Grand Prix,1981-10-17,Mixed,75,15
+358,1982,35,South African Grand Prix,1982-01-23,Dry,77,1
+359,1982,31,Brazilian Grand Prix,1982-03-21,Dry,63,2
+360,1982,37,United States Grand Prix West,1982-04-04,Dry,75,3
+361,1982,27,San Marino Grand Prix,1982-04-25,Dry,60,4
+362,1982,78,Belgian Grand Prix,1982-05-09,Dry,70,5
+363,1982,45,Monaco Grand Prix,1982-05-23,Dry,76,6
+364,1982,19,Detroit Grand Prix,1982-06-06,Dry,62,7
+365,1982,49,Canadian Grand Prix,1982-06-13,Dry,70,8
+366,1982,76,Dutch Grand Prix,1982-07-03,Dry,72,9
+367,1982,10,British Grand Prix,1982-07-18,Dry,76,10
+368,1982,55,French Grand Prix,1982-07-25,Dry,54,11
+369,1982,25,German Grand Prix,1982-08-08,Mixed,45,12
+370,1982,70,Austrian Grand Prix,1982-08-15,Dry,53,13
+371,1982,20,Swiss Grand Prix,1982-08-29,Dry,80,14
+372,1982,50,Italian Grand Prix,1982-09-12,Mixed,52,15
+373,1982,15,Caesars Palace Grand Prix,1982-09-25,Dry,75,16
+374,1983,31,Brazilian Grand Prix,1983-03-13,Dry,63,1
+375,1983,37,United States Grand Prix West,1983-03-27,Dry,75,2
+376,1983,55,French Grand Prix,1983-04-17,Dry,54,3
+377,1983,27,San Marino Grand Prix,1983-05-01,Dry,60,4
+378,1983,45,Monaco Grand Prix,1983-05-15,Dry,76,5
+379,1983,69,Belgian Grand Prix,1983-05-22,Dry,40,6
+380,1983,19,Detroit Grand Prix,1983-06-05,Dry,60,7
+381,1983,49,Canadian Grand Prix,1983-06-12,Wet,70,8
+382,1983,67,British Grand Prix,1983-07-16,Dry,67,9
+383,1983,25,German Grand Prix,1983-08-07,Dry,45,10
+384,1983,70,Austrian Grand Prix,1983-08-14,Dry,53,11
+385,1983,76,Dutch Grand Prix,1983-08-28,Mixed,72,12
+386,1983,50,Italian Grand Prix,1983-09-11,Dry,52,13
+387,1983,10,European Grand Prix,1983-09-25,Mixed,76,14
+388,1983,35,South African Grand Prix,1983-10-15,Dry,77,15
+389,1984,31,Brazilian Grand Prix,1984-03-25,Dry,61,1
+390,1984,35,South African Grand Prix,1984-04-07,Dry,75,2
+391,1984,78,Belgian Grand Prix,1984-04-29,Dry,70,3
+392,1984,27,San Marino Grand Prix,1984-05-06,Dry,60,4
+393,1984,20,French Grand Prix,1984-05-20,Mixed,79,5
+394,1984,45,Monaco Grand Prix,1984-06-03,Dry,31,6
+395,1984,49,Canadian Grand Prix,1984-06-17,Mixed,70,7
+396,1984,19,Detroit Grand Prix,1984-06-24,Dry,63,8
+397,1984,18,Dallas Grand Prix,1984-07-08,Dry,67,9
+398,1984,10,British Grand Prix,1984-07-22,Mixed,71,10
+399,1984,25,German Grand Prix,1984-08-05,Dry,44,11
+400,1984,70,Austrian Grand Prix,1984-08-19,Dry,51,12
+401,1984,76,Dutch Grand Prix,1984-08-26,Dry,71,13
+402,1984,50,Italian Grand Prix,1984-09-09,Dry,51,14
+403,1984,54,European Grand Prix,1984-10-07,Mixed,67,15
+404,1984,23,Portuguese Grand Prix,1984-10-21,Dry,70,16
+405,1985,31,Brazilian Grand Prix,1985-04-07,Dry,61,1
+406,1985,23,Portuguese Grand Prix,1985-04-21,Dry,67,2
+407,1985,27,San Marino Grand Prix,1985-05-05,Wet,60,3
+408,1985,45,Monaco Grand Prix,1985-05-19,Dry,78,4
+409,1985,49,Canadian Grand Prix,1985-06-16,Dry,70,5
+410,1985,19,Detroit Grand Prix,1985-06-23,Dry,63,6
+411,1985,55,French Grand Prix,1985-07-07,Dry,53,7
+412,1985,67,British Grand Prix,1985-07-21,Dry,65,8
+413,1985,54,German Grand Prix,1985-08-04,Dry,67,9
+414,1985,70,Austrian Grand Prix,1985-08-18,Dry,52,10
+415,1985,76,Dutch Grand Prix,1985-08-25,Dry,70,11
+416,1985,50,Italian Grand Prix,1985-09-08,Dry,51,12
+417,1985,69,Belgian Grand Prix,1985-09-15,Mixed,43,13
+418,1985,10,European Grand Prix,1985-10-06,Dry,75,14
+419,1985,35,South African Grand Prix,1985-10-19,Dry,75,15
+420,1985,1,Australian Grand Prix,1985-11-03,Dry,82,16
+421,1986,31,Brazilian Grand Prix,1986-03-23,Dry,61,1
+422,1986,34,Spanish Grand Prix,1986-04-13,Dry,72,2
+423,1986,27,San Marino Grand Prix,1986-04-27,Dry,60,3
+424,1986,45,Monaco Grand Prix,1986-05-11,Dry,78,4
+425,1986,69,Belgian Grand Prix,1986-05-25,Dry,43,5
+426,1986,49,Canadian Grand Prix,1986-06-15,Wet,69,6
+427,1986,19,Detroit Grand Prix,1986-06-22,Dry,63,7
+428,1986,55,French Grand Prix,1986-07-06,Dry,80,8
+429,1986,10,British Grand Prix,1986-07-13,Dry,75,9
+430,1986,25,German Grand Prix,1986-07-27,Mixed,44,10
+431,1986,26,Hungarian Grand Prix,1986-08-10,Dry,76,11
+432,1986,70,Austrian Grand Prix,1986-08-17,Dry,52,12
+433,1986,50,Italian Grand Prix,1986-09-07,Dry,51,13
+434,1986,23,Portuguese Grand Prix,1986-09-21,Dry,70,14
+435,1986,43,Mexican Grand Prix,1986-10-12,Dry,68,15
+436,1986,1,Australian Grand Prix,1986-10-26,Dry,82,16
+437,1987,31,Brazilian Grand Prix,1987-04-12,Dry,61,1
+438,1987,27,San Marino Grand Prix,1987-05-03,Mixed,59,2
+439,1987,69,Belgian Grand Prix,1987-05-17,Dry,43,3
+440,1987,45,Monaco Grand Prix,1987-05-31,Dry,78,4
+441,1987,19,Detroit Grand Prix,1987-06-21,Dry,63,5
+442,1987,55,French Grand Prix,1987-07-05,Dry,80,6
+443,1987,67,British Grand Prix,1987-07-12,Dry,65,7
+444,1987,25,German Grand Prix,1987-07-26,Dry,44,8
+445,1987,26,Hungarian Grand Prix,1987-08-09,Dry,76,9
+446,1987,70,Austrian Grand Prix,1987-08-16,Dry,52,10
+447,1987,50,Italian Grand Prix,1987-09-06,Mixed,50,11
+448,1987,23,Portuguese Grand Prix,1987-09-20,Dry,70,12
+449,1987,34,Spanish Grand Prix,1987-09-27,Wet,72,13
+450,1987,43,Mexican Grand Prix,1987-10-18,Dry,63,14
+451,1987,71,Japanese Grand Prix,1987-11-01,Wet,51,15
+452,1987,1,Australian Grand Prix,1987-11-15,Dry,82,16
+453,1988,31,Brazilian Grand Prix,1988-04-03,Dry,60,1
+454,1988,27,San Marino Grand Prix,1988-05-01,Wet,60,2
+455,1988,45,Monaco Grand Prix,1988-05-15,Dry,78,3
+456,1988,43,Mexican Grand Prix,1988-05-29,Wet,67,4
+457,1988,49,Canadian Grand Prix,1988-06-12,Mixed,69,5
+458,1988,19,Detroit Grand Prix,1988-06-19,Dry,63,6
+459,1988,55,French Grand Prix,1988-07-03,Dry,80,7
+460,1988,67,British Grand Prix,1988-07-10,Dry,65,8
+461,1988,25,German Grand Prix,1988-07-24,Dry,44,9
+462,1988,26,Hungarian Grand Prix,1988-08-07,Wet,76,10
+463,1988,69,Belgian Grand Prix,1988-08-28,Wet,43,11
+464,1988,50,Italian Grand Prix,1988-09-11,Dry,51,12
+465,1988,23,Portuguese Grand Prix,1988-09-25,Dry,70,13
+466,1988,34,Spanish Grand Prix,1988-10-02,Mixed,72,14
+467,1988,71,Japanese Grand Prix,1988-10-30,Wet,51,15
+468,1988,1,Australian Grand Prix,1988-11-13,Mixed,82,16
+469,1989,31,Brazilian Grand Prix,1989-03-26,Dry,61,1
+470,1989,27,San Marino Grand Prix,1989-04-23,Dry,58,2
+471,1989,45,Monaco Grand Prix,1989-05-07,Dry,77,3
+472,1989,43,Mexican Grand Prix,1989-05-28,Dry,69,4
+473,1989,58,United States Grand Prix,1989-06-04,Dry,75,5
+474,1989,49,Canadian Grand Prix,1989-06-18,Dry,69,6
+475,1989,55,French Grand Prix,1989-07-09,Dry,80,7
+476,1989,67,British Grand Prix,1989-07-16,Dry,64,8
+477,1989,25,German Grand Prix,1989-07-30,Wet,45,9
+478,1989,26,Hungarian Grand Prix,1989-08-13,Dry,77,10
+479,1989,69,Belgian Grand Prix,1989-08-27,Dry,44,11
+480,1989,50,Italian Grand Prix,1989-09-10,Dry,53,12
+481,1989,23,Portuguese Grand Prix,1989-09-24,Dry,71,13
+482,1989,34,Spanish Grand Prix,1989-10-01,Dry,73,14
+483,1989,71,Japanese Grand Prix,1989-10-22,Mixed,53,15
+484,1989,1,Australian Grand Prix,1989-11-05,Dry,70,16
+485,1990,58,United States Grand Prix,1990-03-11,Dry,72,1
+486,1990,29,Brazilian Grand Prix,1990-03-25,Dry,71,2
+487,1990,27,San Marino Grand Prix,1990-05-13,Dry,61,3
+488,1990,45,Monaco Grand Prix,1990-05-27,Dry,78,4
+489,1990,49,Canadian Grand Prix,1990-06-10,Dry,70,5
+490,1990,43,Mexican Grand Prix,1990-06-24,Dry,69,6
+491,1990,55,French Grand Prix,1990-07-08,Dry,80,7
+492,1990,67,British Grand Prix,1990-07-15,Dry,64,8
+493,1990,25,German Grand Prix,1990-07-29,Dry,45,9
+494,1990,26,Hungarian Grand Prix,1990-08-12,Dry,77,10
+495,1990,69,Belgian Grand Prix,1990-08-26,Dry,44,11
+496,1990,50,Italian Grand Prix,1990-09-09,Dry,53,12
+497,1990,23,Portuguese Grand Prix,1990-09-23,Dry,61,13
+498,1990,34,Spanish Grand Prix,1990-09-30,Dry,73,14
+499,1990,71,Japanese Grand Prix,1990-10-21,Dry,53,15
+500,1990,1,Australian Grand Prix,1990-11-04,Dry,81,16
+501,1991,58,United States Grand Prix,1991-03-10,Dry,81,1
+502,1991,29,Brazilian Grand Prix,1991-03-24,Wet,71,2
+503,1991,27,San Marino Grand Prix,1991-04-28,Dry,61,3
+504,1991,45,Monaco Grand Prix,1991-05-12,Dry,78,4
+505,1991,49,Canadian Grand Prix,1991-06-02,Wet,69,5
+506,1991,43,Mexican Grand Prix,1991-06-16,Dry,67,6
+507,1991,40,French Grand Prix,1991-07-07,Dry,72,7
+508,1991,67,British Grand Prix,1991-07-14,Dry,59,8
+509,1991,25,German Grand Prix,1991-07-28,Dry,45,9
+510,1991,26,Hungarian Grand Prix,1991-08-11,Wet,77,10
+511,1991,69,Belgian Grand Prix,1991-08-25,Dry,44,11
+512,1991,50,Italian Grand Prix,1991-09-08,Dry,53,12
+513,1991,23,Portuguese Grand Prix,1991-09-22,Dry,71,13
+514,1991,16,Spanish Grand Prix,1991-09-29,Dry,65,14
+515,1991,71,Japanese Grand Prix,1991-10-20,Mixed,53,15
+516,1991,1,Australian Grand Prix,1991-11-03,Dry,14,16
+517,1992,35,South African Grand Prix,1992-03-01,Dry,72,1
+518,1992,43,Mexican Grand Prix,1992-03-22,Dry,69,2
+519,1992,29,Brazilian Grand Prix,1992-04-05,Mixed,71,3
+520,1992,16,Spanish Grand Prix,1992-05-03,Dry,65,4
+521,1992,27,San Marino Grand Prix,1992-05-17,Wet,60,5
+522,1992,45,Monaco Grand Prix,1992-05-31,Dry,78,6
+523,1992,49,Canadian Grand Prix,1992-06-14,Mixed,69,7
+524,1992,40,French Grand Prix,1992-07-05,Dry,69,8
+525,1992,67,British Grand Prix,1992-07-12,Wet,59,9
+526,1992,25,German Grand Prix,1992-07-26,Dry,45,10
+527,1992,26,Hungarian Grand Prix,1992-08-16,Mixed,77,11
+528,1992,69,Belgian Grand Prix,1992-08-30,Dry,44,12
+529,1992,50,Italian Grand Prix,1992-09-13,Dry,53,13
+530,1992,23,Portuguese Grand Prix,1992-09-27,Wet,71,14
+531,1992,71,Japanese Grand Prix,1992-10-25,Dry,53,15
+532,1992,1,Australian Grand Prix,1992-11-08,Dry,81,16
+533,1993,35,South African Grand Prix,1993-03-14,Dry,72,1
+534,1993,29,Brazilian Grand Prix,1993-03-28,Dry,71,2
+535,1993,21,European Grand Prix,1993-04-11,Dry,76,3
+536,1993,27,San Marino Grand Prix,1993-04-25,Dry,61,4
+537,1993,16,Spanish Grand Prix,1993-05-09,Dry,65,5
+538,1993,45,Monaco Grand Prix,1993-05-23,Dry,78,6
+539,1993,49,Canadian Grand Prix,1993-06-13,Wet,69,7
+540,1993,40,French Grand Prix,1993-07-04,Dry,72,8
+541,1993,67,British Grand Prix,1993-07-11,Dry,59,9
+542,1993,25,German Grand Prix,1993-07-25,Dry,45,10
+543,1993,26,Hungarian Grand Prix,1993-08-15,Dry,77,11
+544,1993,69,Belgian Grand Prix,1993-08-29,Dry,44,12
+545,1993,50,Italian Grand Prix,1993-09-12,Dry,53,13
+546,1993,23,Portuguese Grand Prix,1993-09-26,Dry,71,14
+547,1993,71,Japanese Grand Prix,1993-10-24,Dry,53,15
+548,1993,1,Australian Grand Prix,1993-11-07,Dry,79,16
+549,1994,29,Brazilian Grand Prix,1994-03-27,Dry,71,1
+550,1994,2,Pacific Grand Prix,1994-04-17,Wet,83,2
+551,1994,27,San Marino Grand Prix,1994-05-01,Dry,58,3
+552,1994,45,Monaco Grand Prix,1994-05-15,Wet,78,4
+553,1994,16,Spanish Grand Prix,1994-05-29,Wet,65,5
+554,1994,49,Canadian Grand Prix,1994-06-12,Mixed,69,6
+555,1994,40,French Grand Prix,1994-07-03,Dry,72,7
+556,1994,67,British Grand Prix,1994-07-10,Mixed,60,8
+557,1994,25,German Grand Prix,1994-07-31,Dry,45,9
+558,1994,26,Hungarian Grand Prix,1994-08-14,Dry,77,10
+559,1994,69,Belgian Grand Prix,1994-08-28,Mixed,44,11
+560,1994,50,Italian Grand Prix,1994-09-11,Dry,53,12
+561,1994,23,Portuguese Grand Prix,1994-09-25,Dry,71,13
+562,1994,34,European Grand Prix,1994-10-16,Dry,69,14
+563,1994,71,Japanese Grand Prix,1994-11-06,Mixed,50,15
+564,1994,1,Australian Grand Prix,1994-11-13,Dry,81,16
+565,1995,29,Brazilian Grand Prix,1995-03-26,Dry,71,1
+566,1995,13,Argentine Grand Prix,1995-04-09,Dry,72,2
+567,1995,27,San Marino Grand Prix,1995-04-30,Dry,63,3
+568,1995,16,Spanish Grand Prix,1995-05-14,Dry,65,4
+569,1995,45,Monaco Grand Prix,1995-05-28,Dry,78,5
+570,1995,49,Canadian Grand Prix,1995-06-11,Dry,68,6
+571,1995,40,French Grand Prix,1995-07-02,Dry,72,7
+572,1995,67,British Grand Prix,1995-07-16,Mixed,61,8
+573,1995,25,German Grand Prix,1995-07-30,Mixed,45,9
+574,1995,26,Hungarian Grand Prix,1995-08-13,Dry,77,10
+575,1995,69,Belgian Grand Prix,1995-08-27,Dry,44,11
+576,1995,50,Italian Grand Prix,1995-09-10,Dry,53,12
+577,1995,23,Portuguese Grand Prix,1995-09-24,Dry,71,13
+578,1995,54,European Grand Prix,1995-10-01,Mixed,67,14
+579,1995,2,Pacific Grand Prix,1995-10-22,Dry,83,15
+580,1995,71,Japanese Grand Prix,1995-10-29,Dry,53,16
+581,1995,1,Australian Grand Prix,1995-11-12,Wet,81,17
+582,1996,42,Australian Grand Prix,1996-03-10,Dry,58,1
+583,1996,29,Brazilian Grand Prix,1996-03-31,Mixed,71,2
+584,1996,13,Argentine Grand Prix,1996-04-07,Dry,72,3
+585,1996,54,European Grand Prix,1996-04-28,Dry,67,4
+586,1996,27,San Marino Grand Prix,1996-05-05,Wet,63,5
+587,1996,45,Monaco Grand Prix,1996-05-19,Dry,75,6
+588,1996,16,Spanish Grand Prix,1996-06-02,Dry,65,7
+589,1996,49,Canadian Grand Prix,1996-06-16,Dry,69,8
+590,1996,40,French Grand Prix,1996-06-30,Dry,72,9
+591,1996,67,British Grand Prix,1996-07-14,Dry,61,10
+592,1996,25,German Grand Prix,1996-07-28,Dry,45,11
+593,1996,26,Hungarian Grand Prix,1996-08-11,Dry,77,12
+594,1996,69,Belgian Grand Prix,1996-08-25,Wet,44,13
+595,1996,50,Italian Grand Prix,1996-09-08,Dry,53,14
+596,1996,23,Portuguese Grand Prix,1996-09-22,Mixed,70,15
+597,1996,71,Japanese Grand Prix,1996-10-13,Dry,52,16
+598,1997,42,Australian Grand Prix,1997-03-09,Wet,58,1
+599,1997,29,Brazilian Grand Prix,1997-03-30,Dry,72,2
+600,1997,13,Argentine Grand Prix,1997-04-13,Dry,72,3
+601,1997,27,San Marino Grand Prix,1997-04-27,Dry,62,4
+602,1997,45,Monaco Grand Prix,1997-05-11,Dry,62,5
+603,1997,16,Spanish Grand Prix,1997-05-25,Mixed,64,6
+604,1997,49,Canadian Grand Prix,1997-06-15,Mixed,54,7
+605,1997,40,French Grand Prix,1997-06-29,Dry,72,8
+606,1997,67,British Grand Prix,1997-07-13,Dry,59,9
+607,1997,25,German Grand Prix,1997-07-27,Dry,45,10
+608,1997,26,Hungarian Grand Prix,1997-08-10,Dry,77,11
+609,1997,69,Belgian Grand Prix,1997-08-24,Dry,44,12
+610,1997,50,Italian Grand Prix,1997-09-07,Dry,53,13
+611,1997,70,Austrian Grand Prix,1997-09-21,Wet,71,14
+612,1997,54,Luxembourg Grand Prix,1997-09-28,Dry,67,15
+613,1997,71,Japanese Grand Prix,1997-10-12,Dry,53,16
+614,1997,34,European Grand Prix,1997-10-26,Dry,69,17
+615,1998,42,Australian Grand Prix,1998-03-08,Wet,58,1
+616,1998,29,Brazilian Grand Prix,1998-03-29,Dry,72,2
+617,1998,13,Argentine Grand Prix,1998-04-12,Dry,72,3
+618,1998,27,San Marino Grand Prix,1998-04-26,Wet,62,4
+619,1998,16,Spanish Grand Prix,1998-05-10,Dry,65,5
+620,1998,45,Monaco Grand Prix,1998-05-24,Dry,78,6
+621,1998,49,Canadian Grand Prix,1998-06-07,Wet,69,7
+622,1998,40,French Grand Prix,1998-06-28,Dry,71,8
+623,1998,67,British Grand Prix,1998-07-12,Dry,60,9
+624,1998,70,Austrian Grand Prix,1998-07-26,Mixed,71,10
+625,1998,25,German Grand Prix,1998-08-02,Dry,45,11
+626,1998,26,Hungarian Grand Prix,1998-08-16,Dry,77,12
+627,1998,69,Belgian Grand Prix,1998-08-30,Mixed,44,13
+628,1998,50,Italian Grand Prix,1998-09-13,Dry,53,14
+629,1998,54,Luxembourg Grand Prix,1998-09-27,Dry,67,15
+630,1998,71,Japanese Grand Prix,1998-11-01,Wet,51,16
+631,1999,42,Australian Grand Prix,1999-03-07,Dry,57,1
+632,1999,29,Brazilian Grand Prix,1999-04-11,Mixed,72,2
+633,1999,27,San Marino Grand Prix,1999-05-02,Wet,62,3
+634,1999,45,Monaco Grand Prix,1999-05-16,Dry,78,4
+635,1999,16,Spanish Grand Prix,1999-05-30,Dry,65,5
+636,1999,49,Canadian Grand Prix,1999-06-13,Mixed,69,6
+637,1999,40,French Grand Prix,1999-06-27,Dry,72,7
+638,1999,67,British Grand Prix,1999-07-11,Mixed,60,8
+639,1999,70,Austrian Grand Prix,1999-07-25,Dry,71,9
+640,1999,25,German Grand Prix,1999-08-01,Dry,45,10
+641,1999,26,Hungarian Grand Prix,1999-08-15,Mixed,77,11
+642,1999,69,Belgian Grand Prix,1999-08-29,Dry,44,12
+643,1999,50,Italian Grand Prix,1999-09-12,Dry,53,13
+644,1999,54,European Grand Prix,1999-09-26,Dry,66,14
+645,1999,65,Malaysian Grand Prix,1999-10-17,Dry,56,15
+646,1999,71,Japanese Grand Prix,1999-10-31,Wet,53,16
+647,2000,42,Australian Grand Prix,2000-03-12,Dry,58,1
+648,2000,29,Brazilian Grand Prix,2000-03-26,Wet,71,2
+649,2000,27,San Marino Grand Prix,2000-04-09,Dry,62,3
+650,2000,67,British Grand Prix,2000-04-23,Dry,60,4
+651,2000,16,Spanish Grand Prix,2000-05-07,Dry,65,5
+652,2000,54,European Grand Prix,2000-05-21,Mixed,67,6
+653,2000,45,Monaco Grand Prix,2000-06-04,Dry,78,7
+654,2000,49,Canadian Grand Prix,2000-06-18,Dry,69,8
+655,2000,40,French Grand Prix,2000-07-02,Dry,72,9
+656,2000,70,Austrian Grand Prix,2000-07-16,Dry,71,10
+657,2000,25,German Grand Prix,2000-07-30,Dry,45,11
+658,2000,26,Hungarian Grand Prix,2000-08-13,Mixed,77,12
+659,2000,69,Belgian Grand Prix,2000-08-27,Mixed,44,13
+660,2000,50,Italian Grand Prix,2000-09-10,Dry,53,14
+661,2000,28,United States Grand Prix,2000-09-24,Dry,73,15
+662,2000,71,Japanese Grand Prix,2000-10-08,Dry,53,16
+663,2000,65,Malaysian Grand Prix,2000-10-22,Dry,56,17
+664,2001,42,Australian Grand Prix,2001-03-04,Dry,58,1
+665,2001,65,Malaysian Grand Prix,2001-03-18,Dry,55,2
+666,2001,29,Brazilian Grand Prix,2001-04-01,Mixed,71,3
+667,2001,27,San Marino Grand Prix,2001-04-15,Dry,62,4
+668,2001,16,Spanish Grand Prix,2001-04-29,Dry,65,5
+669,2001,70,Austrian Grand Prix,2001-05-13,Wet,71,6
+670,2001,45,Monaco Grand Prix,2001-05-27,Dry,78,7
+671,2001,49,Canadian Grand Prix,2001-06-10,Wet,69,8
+672,2001,54,European Grand Prix,2001-06-24,Mixed,67,9
+673,2001,40,French Grand Prix,2001-07-01,Dry,72,10
+674,2001,67,British Grand Prix,2001-07-15,Dry,60,11
+675,2001,25,German Grand Prix,2001-07-29,Dry,45,12
+676,2001,26,Hungarian Grand Prix,2001-08-19,Dry,77,13
+677,2001,69,Belgian Grand Prix,2001-09-02,Mixed,36,14
+678,2001,50,Italian Grand Prix,2001-09-16,Dry,53,15
+679,2001,28,United States Grand Prix,2001-09-30,Dry,73,16
+680,2001,71,Japanese Grand Prix,2001-10-14,Dry,53,17
+681,2002,42,Australian Grand Prix,2002-03-03,Dry,58,1
+682,2002,65,Malaysian Grand Prix,2002-03-17,Wet,56,2
+683,2002,29,Brazilian Grand Prix,2002-03-31,Dry,71,3
+684,2002,27,San Marino Grand Prix,2002-04-14,Mixed,62,4
+685,2002,16,Spanish Grand Prix,2002-04-28,Dry,65,5
+686,2002,70,Austrian Grand Prix,2002-05-12,Dry,71,6
+687,2002,45,Monaco Grand Prix,2002-05-26,Dry,78,7
+688,2002,49,Canadian Grand Prix,2002-06-09,Mixed,70,8
+689,2002,54,European Grand Prix,2002-06-23,Dry,60,9
+690,2002,67,British Grand Prix,2002-07-07,Dry,60,10
+691,2002,40,French Grand Prix,2002-07-21,Dry,72,11
+692,2002,25,German Grand Prix,2002-07-28,Dry,67,12
+693,2002,26,Hungarian Grand Prix,2002-08-18,Mixed,77,13
+694,2002,69,Belgian Grand Prix,2002-09-01,Dry,44,14
+695,2002,50,Italian Grand Prix,2002-09-15,Mixed,53,15
+696,2002,28,United States Grand Prix,2002-09-29,Dry,73,16
+697,2002,71,Japanese Grand Prix,2002-10-13,Dry,53,17
+698,2003,42,Australian Grand Prix,2003-03-09,Dry,58,1
+699,2003,65,Malaysian Grand Prix,2003-03-23,Dry,56,2
+700,2003,29,Brazilian Grand Prix,2003-04-06,Mixed,54,3
+701,2003,27,San Marino Grand Prix,2003-04-20,Dry,62,4
+702,2003,16,Spanish Grand Prix,2003-05-04,Dry,65,5
+703,2003,70,Austrian Grand Prix,2003-05-18,Dry,69,6
+704,2003,45,Monaco Grand Prix,2003-06-01,Dry,78,7
+705,2003,49,Canadian Grand Prix,2003-06-15,Dry,70,8
+706,2003,54,European Grand Prix,2003-06-29,Dry,60,9
+707,2003,40,French Grand Prix,2003-07-06,Mixed,70,10
+708,2003,67,British Grand Prix,2003-07-20,Mixed,60,11
+709,2003,25,German Grand Prix,2003-08-03,Dry,67,12
+710,2003,26,Hungarian Grand Prix,2003-08-24,Dry,70,13
+711,2003,50,Italian Grand Prix,2003-09-14,Dry,53,14
+712,2003,28,United States Grand Prix,2003-09-28,Dry,73,15
+713,2003,71,Japanese Grand Prix,2003-10-12,Dry,53,16
+714,2004,42,Australian Grand Prix,2004-03-07,Dry,58,1
+715,2004,65,Malaysian Grand Prix,2004-03-21,Mixed,56,2
+716,2004,8,Bahrain Grand Prix,2004-04-04,Dry,57,3
+717,2004,27,San Marino Grand Prix,2004-04-25,Dry,62,4
+718,2004,16,Spanish Grand Prix,2004-05-09,Dry,66,5
+719,2004,45,Monaco Grand Prix,2004-05-23,Dry,77,6
+720,2004,54,European Grand Prix,2004-05-30,Wet,60,7
+721,2004,49,Canadian Grand Prix,2004-06-13,Dry,70,8
+722,2004,28,United States Grand Prix,2004-06-20,Dry,73,9
+723,2004,40,French Grand Prix,2004-07-04,Dry,70,10
+724,2004,67,British Grand Prix,2004-07-11,Dry,60,11
+725,2004,25,German Grand Prix,2004-07-25,Dry,66,12
+726,2004,26,Hungarian Grand Prix,2004-08-15,Mixed,70,13
+727,2004,69,Belgian Grand Prix,2004-08-29,Dry,44,14
+728,2004,50,Italian Grand Prix,2004-09-12,Dry,53,15
+729,2004,66,Chinese Grand Prix,2004-09-26,Dry,56,16
+730,2004,71,Japanese Grand Prix,2004-10-10,Dry,53,17
+731,2004,29,Brazilian Grand Prix,2004-10-24,Dry,71,18
+732,2005,42,Australian Grand Prix,2005-03-06,Dry,57,1
+733,2005,65,Malaysian Grand Prix,2005-03-20,Dry,56,2
+734,2005,8,Bahrain Grand Prix,2005-04-03,Dry,57,3
+735,2005,27,San Marino Grand Prix,2005-04-24,Dry,62,4
+736,2005,16,Spanish Grand Prix,2005-05-08,Dry,66,5
+737,2005,45,Monaco Grand Prix,2005-05-22,Dry,78,6
+738,2005,54,European Grand Prix,2005-05-29,Mixed,59,7
+739,2005,49,Canadian Grand Prix,2005-06-12,Wet,70,8
+740,2005,28,United States Grand Prix,2005-06-19,Dry,73,9
+741,2005,40,French Grand Prix,2005-07-03,Dry,70,10
+742,2005,67,British Grand Prix,2005-07-10,Dry,60,11
+743,2005,25,German Grand Prix,2005-07-24,Mixed,67,12
+744,2005,26,Hungarian Grand Prix,2005-07-31,Dry,70,13
+745,2005,30,Turkish Grand Prix,2005-08-21,Dry,58,14
+746,2005,50,Italian Grand Prix,2005-09-04,Dry,53,15
+747,2005,69,Belgian Grand Prix,2005-09-11,Mixed,44,16
+748,2005,29,Brazilian Grand Prix,2005-09-25,Dry,71,17
+749,2005,71,Japanese Grand Prix,2005-10-09,Dry,53,18
+750,2005,66,Chinese Grand Prix,2005-10-16,Dry,56,19
+751,2006,8,Bahrain Grand Prix,2006-03-12,Wet,57,1
+752,2006,65,Malaysian Grand Prix,2006-03-19,Mixed,56,2
+753,2006,42,Australian Grand Prix,2006-04-02,Mixed,57,3
+754,2006,27,San Marino Grand Prix,2006-04-23,Wet,62,4
+755,2006,54,European Grand Prix,2006-05-07,Dry,60,5
+756,2006,16,Spanish Grand Prix,2006-05-14,Mixed,66,6
+757,2006,45,Monaco Grand Prix,2006-05-28,Dry,78,7
+758,2006,67,British Grand Prix,2006-06-11,Dry,60,8
+759,2006,49,Canadian Grand Prix,2006-06-25,Mixed,70,9
+760,2006,28,United States Grand Prix,2006-07-02,Dry,73,10
+761,2006,40,French Grand Prix,2006-07-16,Dry,70,11
+762,2006,25,German Grand Prix,2006-07-30,Wet,67,12
+763,2006,26,Hungarian Grand Prix,2006-08-06,Wet,70,13
+764,2006,30,Turkish Grand Prix,2006-08-27,Dry,58,14
+765,2006,50,Italian Grand Prix,2006-09-10,Wet,53,15
+766,2006,66,Chinese Grand Prix,2006-10-01,Wet,56,16
+767,2006,71,Japanese Grand Prix,2006-10-08,Dry,53,17
+768,2006,29,Brazilian Grand Prix,2006-10-22,Mixed,71,18
+769,2007,42,Australian Grand Prix,2007-03-18,Mixed,58,1
+770,2007,65,Malaysian Grand Prix,2007-04-08,Dry,56,2
+771,2007,8,Bahrain Grand Prix,2007-04-15,Dry,57,3
+772,2007,16,Spanish Grand Prix,2007-05-13,Mixed,65,4
+773,2007,45,Monaco Grand Prix,2007-05-27,Dry,78,5
+774,2007,49,Canadian Grand Prix,2007-06-10,Mixed,70,6
+775,2007,28,United States Grand Prix,2007-06-17,Dry,73,7
+776,2007,40,French Grand Prix,2007-07-01,Dry,70,8
+777,2007,67,British Grand Prix,2007-07-08,Dry,59,9
+778,2007,54,European Grand Prix,2007-07-22,Wet,60,10
+779,2007,26,Hungarian Grand Prix,2007-08-05,Dry,70,11
+780,2007,30,Turkish Grand Prix,2007-08-26,Dry,58,12
+781,2007,50,Italian Grand Prix,2007-09-09,Dry,53,13
+782,2007,69,Belgian Grand Prix,2007-09-16,Dry,44,14
+783,2007,24,Japanese Grand Prix,2007-09-30,Wet,67,15
+784,2007,66,Chinese Grand Prix,2007-10-07,Dry,56,16
+785,2007,29,Brazilian Grand Prix,2007-10-21,Wet,71,17
+786,2008,42,Australian Grand Prix,2008-03-16,Dry,58,1
+787,2008,65,Malaysian Grand Prix,2008-03-23,Dry,56,2
+788,2008,8,Bahrain Grand Prix,2008-04-06,Mixed,57,3
+789,2008,16,Spanish Grand Prix,2008-04-27,Wet,66,4
+790,2008,30,Turkish Grand Prix,2008-05-11,Dry,58,5
+791,2008,45,Monaco Grand Prix,2008-05-25,Dry,76,6
+792,2008,49,Canadian Grand Prix,2008-06-08,Dry,70,7
+793,2008,40,French Grand Prix,2008-06-22,Dry,70,8
+794,2008,67,British Grand Prix,2008-07-06,Dry,60,9
+795,2008,25,German Grand Prix,2008-07-20,Dry,67,10
+796,2008,26,Hungarian Grand Prix,2008-08-03,Wet,70,11
+797,2008,72,European Grand Prix,2008-08-24,Dry,57,12
+798,2008,69,Belgian Grand Prix,2008-09-07,Dry,44,13
+799,2008,50,Italian Grand Prix,2008-09-14,Dry,53,14
+800,2008,41,Singapore Grand Prix,2008-09-28,Mixed,61,15
+801,2008,24,Japanese Grand Prix,2008-10-12,Dry,67,16
+802,2008,66,Chinese Grand Prix,2008-10-19,Dry,56,17
+803,2008,29,Brazilian Grand Prix,2008-11-02,Dry,71,18
+804,2009,42,Australian Grand Prix,2009-03-29,Dry,58,1
+805,2009,65,Malaysian Grand Prix,2009-04-05,Dry,31,2
+806,2009,66,Chinese Grand Prix,2009-04-19,Wet,56,3
+807,2009,8,Bahrain Grand Prix,2009-04-26,Dry,57,4
+808,2009,16,Spanish Grand Prix,2009-05-10,Dry,66,5
+809,2009,45,Monaco Grand Prix,2009-05-24,Dry,78,6
+810,2009,30,Turkish Grand Prix,2009-06-07,Dry,58,7
+811,2009,67,British Grand Prix,2009-06-21,Mixed,60,8
+812,2009,54,German Grand Prix,2009-07-12,Mixed,60,9
+813,2009,26,Hungarian Grand Prix,2009-07-26,Dry,70,10
+814,2009,72,European Grand Prix,2009-08-23,Dry,57,11
+815,2009,69,Belgian Grand Prix,2009-08-30,Wet,44,12
+816,2009,50,Italian Grand Prix,2009-09-13,Dry,53,13
+817,2009,41,Singapore Grand Prix,2009-09-27,Dry,61,14
+818,2009,71,Japanese Grand Prix,2009-10-04,Wet,53,15
+819,2009,29,Brazilian Grand Prix,2009-10-18,Mixed,71,16
+820,2009,74,Abu Dhabi Grand Prix,2009-11-01,Dry,55,17
+821,2010,8,Bahrain Grand Prix,2010-03-14,Mixed,49,1
+822,2010,42,Australian Grand Prix,2010-03-28,Dry,58,2
+823,2010,65,Malaysian Grand Prix,2010-04-04,Wet,56,3
+824,2010,66,Chinese Grand Prix,2010-04-18,Mixed,56,4
+825,2010,16,Spanish Grand Prix,2010-05-09,Dry,66,5
+826,2010,45,Monaco Grand Prix,2010-05-16,Dry,78,6
+827,2010,30,Turkish Grand Prix,2010-05-30,Dry,58,7
+828,2010,49,Canadian Grand Prix,2010-06-13,Dry,70,8
+829,2010,72,European Grand Prix,2010-06-27,Dry,57,9
+830,2010,67,British Grand Prix,2010-07-11,Dry,52,10
+831,2010,25,German Grand Prix,2010-07-25,Dry,67,11
+832,2010,26,Hungarian Grand Prix,2010-08-01,Dry,70,12
+833,2010,69,Belgian Grand Prix,2010-08-29,Dry,44,13
+834,2010,50,Italian Grand Prix,2010-09-12,Dry,53,14
+835,2010,41,Singapore Grand Prix,2010-09-26,Dry,61,15
+836,2010,71,Japanese Grand Prix,2010-10-10,Dry,53,16
+837,2010,75,Korean Grand Prix,2010-10-24,Dry,55,17
+838,2010,29,Brazilian Grand Prix,2010-11-07,Wet,71,18
+839,2010,74,Abu Dhabi Grand Prix,2010-11-14,Dry,55,19
+840,2011,42,Australian Grand Prix,2011-03-27,Dry,58,1
+841,2011,65,Malaysian Grand Prix,2011-04-10,Dry,56,2
+842,2011,66,Chinese Grand Prix,2011-04-17,Dry,56,3
+843,2011,30,Turkish Grand Prix,2011-05-08,Dry,58,4
+844,2011,16,Spanish Grand Prix,2011-05-22,Dry,66,5
+845,2011,45,Monaco Grand Prix,2011-05-29,Dry,78,6
+846,2011,49,Canadian Grand Prix,2011-06-12,Mixed,70,7
+847,2011,72,European Grand Prix,2011-06-26,Dry,57,8
+848,2011,67,British Grand Prix,2011-07-10,Mixed,52,9
+849,2011,54,German Grand Prix,2011-07-24,Dry,60,10
+850,2011,26,Hungarian Grand Prix,2011-07-31,Dry,70,11
+851,2011,69,Belgian Grand Prix,2011-08-28,Dry,44,12
+852,2011,50,Italian Grand Prix,2011-09-11,Dry,53,13
+853,2011,41,Singapore Grand Prix,2011-09-25,Dry,61,14
+854,2011,71,Japanese Grand Prix,2011-10-09,Dry,53,15
+855,2011,75,Korean Grand Prix,2011-10-16,Dry,55,16
+856,2011,12,Indian Grand Prix,2011-10-30,Dry,60,17
+857,2011,74,Abu Dhabi Grand Prix,2011-11-13,Dry,55,18
+858,2011,29,Brazilian Grand Prix,2011-11-27,Wet,71,19
+859,2012,42,Australian Grand Prix,2012-03-18,Dry,58,1
+860,2012,65,Malaysian Grand Prix,2012-03-25,Dry,56,2
+861,2012,66,Chinese Grand Prix,2012-04-15,Mixed,56,3
+862,2012,8,Bahrain Grand Prix,2012-04-22,Dry,57,4
+863,2012,16,Spanish Grand Prix,2012-05-13,Mixed,66,5
+864,2012,45,Monaco Grand Prix,2012-05-27,Dry,78,6
+865,2012,49,Canadian Grand Prix,2012-06-10,Wet,70,7
+866,2012,72,European Grand Prix,2012-06-24,Dry,57,8
+867,2012,67,British Grand Prix,2012-07-08,Dry,52,9
+868,2012,25,German Grand Prix,2012-07-22,Dry,67,10
+869,2012,26,Hungarian Grand Prix,2012-07-29,Wet,69,11
+870,2012,69,Belgian Grand Prix,2012-09-02,Dry,44,12
+871,2012,50,Italian Grand Prix,2012-09-09,Dry,53,13
+872,2012,41,Singapore Grand Prix,2012-09-23,Mixed,59,14
+873,2012,71,Japanese Grand Prix,2012-10-07,Dry,53,15
+874,2012,75,Korean Grand Prix,2012-10-14,Wet,55,16
+875,2012,12,Indian Grand Prix,2012-10-28,Dry,60,17
+876,2012,74,Abu Dhabi Grand Prix,2012-11-04,Dry,55,18
+877,2012,6,United States Grand Prix,2012-11-18,Dry,56,19
+878,2012,29,Brazilian Grand Prix,2012-11-25,Mixed,71,20
+879,2013,42,Australian Grand Prix,2013-03-17,Dry,58,1
+880,2013,65,Malaysian Grand Prix,2013-03-24,Dry,56,2
+881,2013,66,Chinese Grand Prix,2013-04-14,Wet,56,3
+882,2013,8,Bahrain Grand Prix,2013-04-21,Dry,57,4
+883,2013,16,Spanish Grand Prix,2013-05-12,Dry,66,5
+884,2013,45,Monaco Grand Prix,2013-05-26,Dry,78,6
+885,2013,49,Canadian Grand Prix,2013-06-09,Dry,70,7
+886,2013,67,British Grand Prix,2013-06-30,Wet,52,8
+887,2013,54,German Grand Prix,2013-07-07,Dry,60,9
+888,2013,26,Hungarian Grand Prix,2013-07-28,Dry,70,10
+889,2013,69,Belgian Grand Prix,2013-08-25,Dry,44,11
+890,2013,50,Italian Grand Prix,2013-09-08,Dry,53,12
+891,2013,41,Singapore Grand Prix,2013-09-22,Dry,61,13
+892,2013,75,Korean Grand Prix,2013-10-06,Dry,55,14
+893,2013,71,Japanese Grand Prix,2013-10-13,Mixed,53,15
+894,2013,12,Indian Grand Prix,2013-10-27,Mixed,60,16
+895,2013,74,Abu Dhabi Grand Prix,2013-11-03,Dry,55,17
+896,2013,6,United States Grand Prix,2013-11-17,Dry,56,18
+897,2013,29,Brazilian Grand Prix,2013-11-24,Dry,71,19
+898,2014,42,Australian Grand Prix,2014-03-16,Dry,57,1
+899,2014,65,Malaysian Grand Prix,2014-03-30,Dry,56,2
+900,2014,8,Bahrain Grand Prix,2014-04-06,Dry,57,3
+901,2014,66,Chinese Grand Prix,2014-04-20,Wet,54,4
+902,2014,16,Spanish Grand Prix,2014-05-11,Dry,66,5
+903,2014,45,Monaco Grand Prix,2014-05-25,Mixed,78,6
+904,2014,49,Canadian Grand Prix,2014-06-08,Dry,70,7
+905,2014,70,Austrian Grand Prix,2014-06-22,Dry,71,8
+906,2014,67,British Grand Prix,2014-07-06,Dry,52,9
+907,2014,25,German Grand Prix,2014-07-20,Dry,67,10
+908,2014,26,Hungarian Grand Prix,2014-07-27,Wet,70,11
+909,2014,69,Belgian Grand Prix,2014-08-24,Mixed,44,12
+910,2014,50,Italian Grand Prix,2014-09-07,Dry,53,13
+911,2014,41,Singapore Grand Prix,2014-09-21,Dry,60,14
+912,2014,71,Japanese Grand Prix,2014-10-05,Wet,44,15
+913,2014,68,Russian Grand Prix,2014-10-12,Dry,53,16
+914,2014,6,United States Grand Prix,2014-11-02,Dry,56,17
+915,2014,29,Brazilian Grand Prix,2014-11-09,Dry,71,18
+916,2014,74,Abu Dhabi Grand Prix,2014-11-23,Dry,55,19
+917,2015,42,Australian Grand Prix,2015-03-15,Dry,58,1
+918,2015,65,Malaysian Grand Prix,2015-03-29,Wet,56,2
+919,2015,66,Chinese Grand Prix,2015-04-12,Wet,56,3
+920,2015,8,Bahrain Grand Prix,2015-04-19,Dry,57,4
+921,2015,16,Spanish Grand Prix,2015-05-10,Mixed,66,5
+922,2015,45,Monaco Grand Prix,2015-05-24,Mixed,78,6
+923,2015,49,Canadian Grand Prix,2015-06-07,Dry,70,7
+924,2015,70,Austrian Grand Prix,2015-06-21,Dry,71,8
+925,2015,67,British Grand Prix,2015-07-05,Dry,52,9
+926,2015,26,Hungarian Grand Prix,2015-07-26,Dry,69,10
+927,2015,69,Belgian Grand Prix,2015-08-23,Dry,43,11
+928,2015,50,Italian Grand Prix,2015-09-06,Dry,53,12
+929,2015,41,Singapore Grand Prix,2015-09-20,Dry,61,13
+930,2015,71,Japanese Grand Prix,2015-09-27,Dry,53,14
+931,2015,68,Russian Grand Prix,2015-10-11,Dry,53,15
+932,2015,6,United States Grand Prix,2015-10-25,Dry,56,16
+933,2015,43,Mexican Grand Prix,2015-11-01,Dry,71,17
+934,2015,29,Brazilian Grand Prix,2015-11-15,Dry,71,18
+935,2015,74,Abu Dhabi Grand Prix,2015-11-29,Dry,55,19
+936,2016,42,Australian Grand Prix,2016-03-20,Wet,57,1
+937,2016,8,Bahrain Grand Prix,2016-04-03,Dry,57,2
+938,2016,66,Chinese Grand Prix,2016-04-17,Mixed,56,3
+939,2016,68,Russian Grand Prix,2016-05-01,Dry,53,4
+940,2016,16,Spanish Grand Prix,2016-05-15,Dry,66,5
+941,2016,45,Monaco Grand Prix,2016-05-29,Mixed,78,6
+942,2016,49,Canadian Grand Prix,2016-06-12,Wet,70,7
+943,2016,9,European Grand Prix,2016-06-19,Dry,51,8
+944,2016,70,Austrian Grand Prix,2016-07-03,Dry,71,9
+945,2016,67,British Grand Prix,2016-07-10,Dry,52,10
+946,2016,26,Hungarian Grand Prix,2016-07-24,Wet,70,11
+947,2016,25,German Grand Prix,2016-07-31,Dry,67,12
+948,2016,69,Belgian Grand Prix,2016-08-28,Dry,44,13
+949,2016,50,Italian Grand Prix,2016-09-04,Dry,53,14
+950,2016,41,Singapore Grand Prix,2016-09-18,Mixed,61,15
+951,2016,65,Malaysian Grand Prix,2016-10-02,Wet,56,16
+952,2016,71,Japanese Grand Prix,2016-10-09,Wet,53,17
+953,2016,6,United States Grand Prix,2016-10-23,Dry,56,18
+954,2016,43,Mexican Grand Prix,2016-10-30,Dry,71,19
+955,2016,29,Brazilian Grand Prix,2016-11-13,Mixed,71,20
+956,2016,74,Abu Dhabi Grand Prix,2016-11-27,Dry,55,21
+957,2017,42,Australian Grand Prix,2017-03-26,Dry,57,1
+958,2017,66,Chinese Grand Prix,2017-04-09,Wet,56,2
+959,2017,8,Bahrain Grand Prix,2017-04-16,Wet,57,3
+960,2017,68,Russian Grand Prix,2017-04-30,Dry,52,4
+961,2017,16,Spanish Grand Prix,2017-05-14,Mixed,66,5
+962,2017,45,Monaco Grand Prix,2017-05-28,Dry,78,6
+963,2017,49,Canadian Grand Prix,2017-06-11,Mixed,70,7
+964,2017,9,Azerbaijan Grand Prix,2017-06-25,Dry,51,8
+965,2017,70,Austrian Grand Prix,2017-07-09,Mixed,71,9
+966,2017,67,British Grand Prix,2017-07-16,Wet,51,10
+967,2017,26,Hungarian Grand Prix,2017-07-30,Mixed,70,11
+968,2017,69,Belgian Grand Prix,2017-08-27,Mixed,44,12
+969,2017,50,Italian Grand Prix,2017-09-03,Dry,53,13
+970,2017,41,Singapore Grand Prix,2017-09-17,Dry,58,14
+971,2017,65,Malaysian Grand Prix,2017-10-01,Dry,56,15
+972,2017,71,Japanese Grand Prix,2017-10-08,Mixed,53,16
+973,2017,6,United States Grand Prix,2017-10-22,Wet,56,17
+974,2017,43,Mexican Grand Prix,2017-10-29,Dry,71,18
+975,2017,29,Brazilian Grand Prix,2017-11-12,Dry,71,19
+976,2017,74,Abu Dhabi Grand Prix,2017-11-26,Dry,55,20
+977,2018,42,Australian Grand Prix,2018-03-25,Dry,58,1
+978,2018,8,Bahrain Grand Prix,2018-04-08,Dry,57,2
+979,2018,66,Chinese Grand Prix,2018-04-15,Dry,56,3
+980,2018,9,Azerbaijan Grand Prix,2018-04-29,Dry,51,4
+981,2018,16,Spanish Grand Prix,2018-05-13,Dry,66,5
+982,2018,45,Monaco Grand Prix,2018-05-27,Dry,78,6
+983,2018,49,Canadian Grand Prix,2018-06-10,Wet,68,7
+984,2018,55,French Grand Prix,2018-06-24,Wet,53,8
+985,2018,70,Austrian Grand Prix,2018-07-01,Wet,71,9
+986,2018,67,British Grand Prix,2018-07-08,Dry,52,10
+987,2018,25,German Grand Prix,2018-07-22,Dry,67,11
+988,2018,26,Hungarian Grand Prix,2018-07-29,Dry,70,12
+989,2018,69,Belgian Grand Prix,2018-08-26,Dry,44,13
+990,2018,50,Italian Grand Prix,2018-09-02,Dry,53,14
+991,2018,41,Singapore Grand Prix,2018-09-16,Dry,61,15
+992,2018,68,Russian Grand Prix,2018-09-30,Dry,53,16
+993,2018,71,Japanese Grand Prix,2018-10-07,Wet,53,17
+994,2018,6,United States Grand Prix,2018-10-21,Wet,56,18
+995,2018,43,Mexican Grand Prix,2018-10-28,Dry,71,19
+996,2018,29,Brazilian Grand Prix,2018-11-11,Mixed,71,20
+997,2018,74,Abu Dhabi Grand Prix,2018-11-25,Dry,55,21
+998,2019,42,Australian Grand Prix,2019-03-17,Dry,58,1
+999,2019,8,Bahrain Grand Prix,2019-03-31,Wet,57,2
+1000,2019,66,Chinese Grand Prix,2019-04-14,Wet,56,3
+1001,2019,9,Azerbaijan Grand Prix,2019-04-28,Dry,51,4
+1002,2019,16,Spanish Grand Prix,2019-05-12,Dry,66,5
+1003,2019,45,Monaco Grand Prix,2019-05-26,Dry,78,6
+1004,2019,49,Canadian Grand Prix,2019-06-09,Wet,70,7
+1005,2019,55,French Grand Prix,2019-06-23,Dry,53,8
+1006,2019,70,Austrian Grand Prix,2019-06-30,Dry,71,9
+1007,2019,67,British Grand Prix,2019-07-14,Wet,52,10
+1008,2019,25,German Grand Prix,2019-07-28,Wet,64,11
+1009,2019,26,Hungarian Grand Prix,2019-08-04,Mixed,70,12
+1010,2019,69,Belgian Grand Prix,2019-09-01,Dry,44,13
+1011,2019,50,Italian Grand Prix,2019-09-08,Dry,53,14
+1012,2019,41,Singapore Grand Prix,2019-09-22,Dry,61,15
+1013,2019,68,Russian Grand Prix,2019-09-29,Dry,53,16
+1014,2019,71,Japanese Grand Prix,2019-10-13,Dry,52,17
+1015,2019,43,Mexican Grand Prix,2019-10-27,Dry,71,18
+1016,2019,6,United States Grand Prix,2019-11-03,Mixed,56,19
+1017,2019,29,Brazilian Grand Prix,2019-11-17,Dry,71,20
+1018,2019,74,Abu Dhabi Grand Prix,2019-12-01,Dry,55,21
+1019,2020,70,Austrian Grand Prix,2020-07-05,Dry,71,1
+1020,2020,70,Styrian Grand Prix,2020-07-12,Dry,71,2
+1021,2020,26,Hungarian Grand Prix,2020-07-19,Mixed,70,3
+1022,2020,67,British Grand Prix,2020-08-02,Dry,52,4
+1023,2020,67,70th Anniversary Grand Prix,2020-08-09,Dry,52,5
+1024,2020,16,Spanish Grand Prix,2020-08-16,Dry,66,6
+1025,2020,69,Belgian Grand Prix,2020-08-30,Dry,44,7
+1026,2020,50,Italian Grand Prix,2020-09-06,Dry,53,8
+1027,2020,52,Tuscan Grand Prix,2020-09-13,Dry,59,9
+1028,2020,68,Russian Grand Prix,2020-09-27,Dry,53,10
+1029,2020,54,Eifel Grand Prix,2020-10-11,Dry,60,11
+1030,2020,59,Portuguese Grand Prix,2020-10-25,Dry,66,12
+1031,2020,27,Emilia Romagna Grand Prix,2020-11-01,Dry,63,13
+1032,2020,30,Turkish Grand Prix,2020-11-15,Dry,58,14
+1033,2020,8,Bahrain Grand Prix,2020-11-29,Dry,57,15
+1034,2020,8,Sakhir Grand Prix,2020-12-06,Dry,87,16
+1035,2020,74,Abu Dhabi Grand Prix,2020-12-13,Wet,55,17
+1036,2021,8,Bahrain Grand Prix,2021-03-28,Dry,56,1
+1037,2021,27,Emilia Romagna Grand Prix,2021-04-18,Dry,63,2
+1038,2021,59,Portuguese Grand Prix,2021-05-02,Mixed,66,3
+1039,2021,16,Spanish Grand Prix,2021-05-09,Dry,66,4
+1040,2021,45,Monaco Grand Prix,2021-05-23,Dry,78,5
+1041,2021,9,Azerbaijan Grand Prix,2021-06-06,Dry,51,6
+1042,2021,55,French Grand Prix,2021-06-20,Dry,53,7
+1043,2021,70,Styrian Grand Prix,2021-06-27,Mixed,71,8
+1044,2021,70,Austrian Grand Prix,2021-07-04,Dry,71,9
+1045,2021,67,British Grand Prix,2021-07-18,Wet,52,10
+1046,2021,26,Hungarian Grand Prix,2021-08-01,Mixed,70,11
+1047,2021,69,Belgian Grand Prix,2021-08-29,Wet,1,12
+1048,2021,76,Dutch Grand Prix,2021-09-05,Dry,72,13
+1049,2021,50,Italian Grand Prix,2021-09-12,Dry,53,14
+1050,2021,68,Russian Grand Prix,2021-09-26,Dry,53,15
+1051,2021,30,Turkish Grand Prix,2021-10-10,Dry,58,16
+1052,2021,6,United States Grand Prix,2021-10-24,Wet,56,17
+1053,2021,43,Mexican Grand Prix,2021-11-07,Wet,71,18
+1054,2021,29,São Paulo Grand Prix,2021-11-14,Dry,71,19
+1055,2021,38,Qatar Grand Prix,2021-11-21,Dry,57,20
+1056,2021,33,Saudi Arabian Grand Prix,2021-12-05,Mixed,50,21
+1057,2021,74,Abu Dhabi Grand Prix,2021-12-12,Dry,58,22
+1058,2022,8,Bahrain Grand Prix,2022-03-20,Dry,57,1
+1059,2022,33,Saudi Arabian Grand Prix,2022-03-27,Dry,50,2
+1060,2022,42,Australian Grand Prix,2022-04-10,Dry,58,3
+1061,2022,27,Emilia Romagna Grand Prix,2022-04-24,Dry,63,4
+1062,2022,44,Miami Grand Prix,2022-05-08,Wet,57,5
+1063,2022,16,Spanish Grand Prix,2022-05-22,Wet,66,6
+1064,2022,45,Monaco Grand Prix,2022-05-29,Wet,64,7
+1065,2022,9,Azerbaijan Grand Prix,2022-06-12,Mixed,51,8
+1066,2022,49,Canadian Grand Prix,2022-06-19,Wet,70,9
+1067,2022,67,British Grand Prix,2022-07-03,Wet,52,10
+1068,2022,70,Austrian Grand Prix,2022-07-10,Dry,71,11
+1069,2022,55,French Grand Prix,2022-07-24,Dry,53,12
+1070,2022,26,Hungarian Grand Prix,2022-07-31,Dry,70,13
+1071,2022,69,Belgian Grand Prix,2022-08-28,Dry,44,14
+1072,2022,76,Dutch Grand Prix,2022-09-04,Mixed,72,15
+1073,2022,50,Italian Grand Prix,2022-09-11,Dry,53,16
+1074,2022,41,Singapore Grand Prix,2022-10-02,Dry,59,17
+1075,2022,71,Japanese Grand Prix,2022-10-09,Wet,28,18
+1076,2022,6,United States Grand Prix,2022-10-23,Dry,56,19
+1077,2022,43,Mexican Grand Prix,2022-10-30,Dry,71,20
+1078,2022,29,São Paulo Grand Prix,2022-11-13,Dry,71,21
+1079,2022,74,Abu Dhabi Grand Prix,2022-11-20,Dry,58,22
+1080,2023,8,Bahrain Grand Prix,2023-03-05,Dry,57,1
+1081,2023,33,Saudi Arabian Grand Prix,2023-03-19,Dry,50,2
+1082,2023,42,Australian Grand Prix,2023-04-02,Dry,58,3
+1083,2023,9,Azerbaijan Grand Prix,2023-04-30,Dry,51,4
+1084,2023,44,Miami Grand Prix,2023-05-07,Dry,57,5
+1085,2023,45,Monaco Grand Prix,2023-05-28,Dry,78,6
+1086,2023,16,Spanish Grand Prix,2023-06-04,Dry,66,7
+1087,2023,49,Canadian Grand Prix,2023-06-18,Wet,70,8
+1088,2023,70,Austrian Grand Prix,2023-07-02,Dry,71,9
+1089,2023,67,British Grand Prix,2023-07-09,Mixed,52,10
+1090,2023,26,Hungarian Grand Prix,2023-07-23,Dry,70,11
+1091,2023,69,Belgian Grand Prix,2023-07-30,Dry,44,12
+1092,2023,76,Dutch Grand Prix,2023-08-27,Dry,72,13
+1093,2023,50,Italian Grand Prix,2023-09-03,Wet,51,14
+1094,2023,41,Singapore Grand Prix,2023-09-17,Dry,62,15
+1095,2023,71,Japanese Grand Prix,2023-09-24,Mixed,53,16
+1096,2023,38,Qatar Grand Prix,2023-10-08,Dry,57,17
+1097,2023,6,United States Grand Prix,2023-10-22,Dry,56,18
+1098,2023,43,Mexican Grand Prix,2023-10-29,Dry,71,19
+1099,2023,29,São Paulo Grand Prix,2023-11-05,Wet,71,20
+1100,2023,36,Las Vegas Grand Prix,2023-11-19,Dry,50,21
+1101,2023,74,Abu Dhabi Grand Prix,2023-11-26,Dry,58,22
+1102,2024,8,Bahrain Grand Prix,2024-03-02,Dry,57,1
+1103,2024,33,Saudi Arabian Grand Prix,2024-03-09,Dry,50,2
+1104,2024,42,Australian Grand Prix,2024-03-24,Dry,58,3
+1105,2024,71,Japanese Grand Prix,2024-04-07,Dry,53,4
+1106,2024,66,Chinese Grand Prix,2024-04-21,Wet,56,5
+1107,2024,44,Miami Grand Prix,2024-05-05,Dry,57,6
+1108,2024,27,Emilia Romagna Grand Prix,2024-05-19,Mixed,63,7
+1109,2024,45,Monaco Grand Prix,2024-05-26,Dry,78,8
+1110,2024,49,Canadian Grand Prix,2024-06-09,Mixed,70,9
+1111,2024,16,Spanish Grand Prix,2024-06-23,Dry,66,10
+1112,2024,70,Austrian Grand Prix,2024-06-30,Dry,71,11
+1113,2024,67,British Grand Prix,2024-07-07,Wet,52,12
+1114,2024,26,Hungarian Grand Prix,2024-07-21,Dry,70,13
+1115,2024,69,Belgian Grand Prix,2024-07-28,Wet,44,14
+1116,2024,76,Dutch Grand Prix,2024-08-25,Dry,72,15
+1117,2024,50,Italian Grand Prix,2024-09-01,Dry,53,16
+1118,2024,9,Azerbaijan Grand Prix,2024-09-15,Dry,51,17
+1119,2024,41,Singapore Grand Prix,2024-09-22,Dry,62,18
+1120,2024,6,United States Grand Prix,2024-10-20,Dry,56,19
+1121,2024,43,Mexican Grand Prix,2024-10-27,Dry,71,20
+1122,2024,29,São Paulo Grand Prix,2024-11-03,Dry,69,21
+1123,2024,36,Las Vegas Grand Prix,2024-11-24,Dry,50,22
+1124,2024,38,Qatar Grand Prix,2024-12-01,Dry,57,23
+1125,2024,74,Abu Dhabi Grand Prix,2024-12-08,Dry,58,24
+1126,2025,42,Australian Grand Prix,2025-03-16,Wet,57,1
+1127,2025,66,Chinese Grand Prix,2025-03-23,Dry,56,2
+1128,2025,71,Japanese Grand Prix,2025-04-06,Dry,53,3
+1129,2025,8,Bahrain Grand Prix,2025-04-13,Dry,57,4
+1130,2025,33,Saudi Arabian Grand Prix,2025-04-20,Dry,50,5
+1131,2025,44,Miami Grand Prix,2025-05-04,Dry,57,6
+1132,2025,27,Emilia Romagna Grand Prix,2025-05-18,Dry,63,7
+1133,2025,45,Monaco Grand Prix,2025-05-25,Dry,78,8
+1134,2025,16,Spanish Grand Prix,2025-06-01,Dry,66,9
+1135,2025,49,Canadian Grand Prix,2025-06-15,Mixed,70,10
+1136,2025,70,Austrian Grand Prix,2025-06-29,Dry,70,11
+1137,2025,67,British Grand Prix,2025-07-06,Wet,52,12
+1138,2025,69,Belgian Grand Prix,2025-07-27,Dry,44,13
+1139,2025,26,Hungarian Grand Prix,2025-08-03,Dry,70,14
+1140,2025,76,Dutch Grand Prix,2025-08-31,Wet,72,15
+1141,2025,50,Italian Grand Prix,2025-09-07,Dry,53,16
+1142,2025,9,Azerbaijan Grand Prix,2025-09-21,Dry,51,17
+1143,2025,41,Singapore Grand Prix,2025-10-05,Wet,62,18
+1144,2025,6,United States Grand Prix,2025-10-19,Dry,56,19
+1145,2025,43,Mexican Grand Prix,2025-10-26,Dry,71,20
+1146,2025,29,São Paulo Grand Prix,2025-11-09,Dry,71,21
+1147,2025,36,Las Vegas Grand Prix,2025-11-23,Dry,50,22
+1148,2025,38,Qatar Grand Prix,2025-11-30,Mixed,57,23
+1149,2025,74,Abu Dhabi Grand Prix,2025-12-07,Dry,58,24
+1150,2026,42,Australian Grand Prix,2026-03-08,Dry,58,1
+1151,2026,66,Chinese Grand Prix,2026-03-15,Dry,56,2
+1152,2026,71,Japanese Grand Prix,2026-03-29,Mixed,53,3
+1153,2026,44,Miami Grand Prix,2026-05-03,Dry,57,4
+1154,2026,49,Canadian Grand Prix,2026-05-24,Dry,68,5
+1155,2026,45,Monaco Grand Prix,2026-06-07,Dry,78,6
+1156,2026,16,Barcelona-Catalunya Grand Prix,2026-06-14,Wet,66,7
+1157,2026,70,Austrian Grand Prix,2026-06-28,Dry,71,8
+1158,2026,67,British Grand Prix,2026-07-05,Mixed,52,9
+1159,2026,69,Belgian Grand Prix,2026-07-19,Mixed,44,10
+1160,2026,26,Hungarian Grand Prix,2026-07-26,Mixed,70,11
+1161,2026,76,Dutch Grand Prix,2026-08-23,Mixed,72,12
+1162,2026,50,Italian Grand Prix,2026-09-06,Wet,53,13
+1163,2026,39,Spanish Grand Prix,2026-09-13,Dry,57,14
+1164,2026,9,Azerbaijan Grand Prix,2026-09-26,Dry,51,15
+1165,2026,65,Bahrain Grand Prix,2026-10-04,Dry,55,16
+1166,2026,41,Singapore Grand Prix,2026-10-11,Dry,62,17
+1167,2026,6,United States Grand Prix,2026-10-25,Dry,56,18
+1168,2026,43,Mexican Grand Prix,2026-11-01,Mixed,71,19
+1169,2026,29,São Paulo Grand Prix,2026-11-08,Mixed,71,20
+1170,2026,36,Las Vegas Grand Prix,2026-11-22,Dry,50,21
