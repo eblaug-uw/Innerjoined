@@ -7,11 +7,16 @@ It turns raw [F1DB](https://github.com/f1db/f1db) data (1950 – 2026 Round 21) 
 db/
 ├── requirements.txt
 ├── script/
-│   ├── build_f1_csvs.py       # step 1
-│   └── csv_to_sql.py          # step 2
-├── csv/                       # output of step 1
-└── schema/
-    └── innerjoined_tables.sql # output of step 2
+│   ├── build_f1_csvs.py            # step 1
+│   └── csv_to_sql.py               # step 2
+├── csv/                            # output of step 1
+├── schema/
+│   ├── innerjoined_tables.sql      # output of step 2
+│   ├── innerjoined_tables_fix.sql  # data fixes
+│   └── rebuild_innerjoined.sql     # final database, fixes included
+└── test/
+    ├── Innerjoined_table_test.sql
+    └── Innerjoined_table_retest.sql
 ```
  
 ## Schema
@@ -65,8 +70,10 @@ python script/csv_to_sql.py csv --out schema/innerjoined_tables.sql
 Requires the PostgreSQL client (`psql`). Set `DATABASE_URL` to your connection string, then run:
 
 ```bash
-psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f schema/innerjoined_tables.sql
+psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f schema/rebuild_innerjoined.sql
 ```
+
+`rebuild_innerjoined.sql` is `innerjoined_tables.sql` with the fixes from `innerjoined_tables_fix.sql` built in: the `Shared` status for 83 shared-car entries, a rule that every `Finished` result has a finish position, and `founded_year` moved back to the team's first car where needed.
 
 ## Data sources
  
@@ -92,17 +99,18 @@ Dates are ISO (`YYYY-MM-DD`).
 | Circuit | Type | RACE → Permanent, STREET → Street, ROAD → Hybrid |
 | Season | Start/EndDate | First and last race on the season calendar |
 | Season | PointsSystem | Official top-N points per era (fastest-lap bonuses excluded) |
-| Team | FoundedYear | First F1 season (proxy; F1DB has no founding dates) |
+| Team | FoundedYear | First F1 season, or the team's first car year if earlier (proxy; F1DB has no founding dates) |
 | Employ | Start/EndDate | First/last race of each unbroken stint with a team; EndDate NULL if the stint includes the latest race |
 | EngineSupplier | Name | Engine make the team raced most that season |
+| GrandPrixResult | Status | `Shared` for the co-driver on 83 shared-car entries |
  
 ### NULLs kept on purpose
- 
+   
 | Column | Reason |
 |---|---|
-| Driver.CarNumber | Permanent numbers started in 2014 |
+| Driver.CarNumber | Permanent numbers started in 2014 | 
 | GrandPrixResult.TotalTime | Retired or lapped |
-| GrandPrixResult.FinishPosition | Not classified; also the co-driver on 83 shared-car entries (UNIQUE (GrandPrixID, FinishPosition)) |
+| GrandPrixResult.FinishPosition | Not classified; also the co-driver on 83 shared-car entries, Status `Shared` (UNIQUE (GrandPrixID, FinishPosition)) |
 | GrandPrixResult.GridPosition | No grid slot recorded, mostly DNS |
 | GrandPrixResult.FastestLap | 0 laps completed, or no lap/time data for the race |
  
