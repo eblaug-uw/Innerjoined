@@ -13,6 +13,7 @@
     "node": ">=26"
   },
   "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
     "@fontsource/titillium-web": "^5.3.0",
     "@supabase/supabase-js": "^2.119.0",
     "react": "^19.3.1",
