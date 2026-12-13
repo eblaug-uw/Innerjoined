@@ -1,14 +1,22 @@
-.explorer { display: flex; flex-direction: column; align-items: center; gap: 1rem; width: min(95vw, 900px); }
+.explorer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: min(95vw, 900px);
+}
 
 .tabs {
   display: flex;
   justify-content: center;
   gap: 0.25rem;
-  border-bottom: 1px solid #38383F;
+  border-bottom: 1px solid #38383f;
   overflow-x: auto;
   scrollbar-width: none;
 }
-.tabs::-webkit-scrollbar { display: none; }
+.tabs::-webkit-scrollbar {
+  display: none;
+}
 
 .tabs button {
   background: transparent;
@@ -16,18 +24,40 @@
   border: none;
   border-bottom: 3px solid transparent;
   padding: 0.6rem 1rem;
-  font-family: 'Titillium Web', sans-serif;
+  font-family: "Titillium Web", sans-serif;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   font-size: 0.85rem;
   white-space: nowrap;
   cursor: pointer;
-  transition: color 0.15s, border-color 0.15s;
+  transition:
+    color 0.15s,
+    border-color 0.15s;
 }
-.tabs button:hover { color: #fff; }
-.tabs button.active { color: #fff; border-bottom-color: #E10600; }
+.tabs button:hover {
+  color: #fff;
+}
+.tabs button.active {
+  color: #fff;
+  border-bottom-color: #e10600;
+}
 
-.pager { display: flex; gap: 1rem; align-items: center; justify-content: center; margin: 1rem 0; }
-.pager button { background: transparent; color: #fff; border: 1px solid #38383F; padding: 0.4rem 1rem; cursor: pointer; }
-.pager button:disabled { opacity: 0.4; cursor: default; }
+.pager {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 0;
+}
+.pager button {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #38383f;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+}
+.pager button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

@@ -1,5 +1,5 @@
 export default function Card({ title, onSubmit, actions, children }) {
-  const Tag = onSubmit ? 'form' : 'div';
+  const Tag = onSubmit ? "form" : "div";
   return (
     <Tag className="card" onSubmit={onSubmit}>
       {title && <h3>{title}</h3>}
