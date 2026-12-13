@@ -1,11 +1,13 @@
 import { useEffect, useState } from 'react';
-import { supabase } from './lib/supabase';
+import { useNavigate, Navigate } from 'react-router';
+import { supabase } from '../lib/supabase';
 
 export default function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [user, setUser] = useState(null);
   const [error, setError] = useState(null);
+  const navigate = useNavigate();
 
   // check who is logged in
   useEffect(() => {
@@ -18,33 +20,18 @@ export default function Login() {
     return () => data.subscription.unsubscribe();
   }, []);
 
-  async function signUp() {
-    setError(null);
-    const { error } = await supabase.auth.signUp({ email, password });
-    if (error) setError(error.message);
-  }
+  async function signIn(e) {
+  e.preventDefault();
+  setError(null);
+  const { error } = await supabase.auth.signInWithPassword({ email, password });
+  if (error) setError(error.message);
+  else navigate('/moderators');
+}
 
-  async function signIn() {
-    setError(null);
-    const { error } = await supabase.auth.signInWithPassword({ email, password });
-    if (error) setError(error.message);
-  }
-
-  async function signOut() {
-    await supabase.auth.signOut();
-  }
-
-  if (user) {
-    return (
-      <section className="explorer">
-        <p>Logged in as {user.email}</p>
-        <button onClick={signOut}>Sign out</button>
-      </section>
-    );
-  }
+  if (user) return <Navigate to="/moderators" replace />;
 
   return (
-    <section className="explorer">
+     <form className="explorer" onSubmit={signIn}>
       <input
         type="email"
         placeholder="email"
@@ -57,9 +44,8 @@ export default function Login() {
         value={password}
         onChange={(e) => setPassword(e.target.value)}
       />
-      <button onClick={signIn}>Sign in</button>
-      <button onClick={signUp}>Sign up</button>
-      {error && <p className="error">{error}</p>}
-    </section>
+      <button type="submit">Sign in</button>
+    {error && <p className="error">{error}</p>}
+  </form>
   );
 }

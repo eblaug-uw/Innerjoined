@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { PGlite } from '@electric-sql/pglite';
-import { supabase } from './lib/supabase';
+import { supabase } from '../lib/supabase';
 
 // rebuild_innerjoined.sql
 const SCHEMA = `

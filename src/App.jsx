@@ -1,6 +1,8 @@
 import { Routes, Route, Link } from 'react-router';
-import DataExplorer from './DataExplorer';
-import QueryEditor from './QueryEditor';
+import DataExplorer from './components/DataExplorer';
+import QueryEditor from './components/QueryEditor';
+import Login from './pages/Login';
+import Moderators from './pages/Moderators';
 
 const F1_RED = '#E10600';
 
@@ -15,6 +17,7 @@ function Home() {
       </svg>
       <Link to="/explore" className="btn">Data Explorer</Link>
       <Link to="/query" className="btn">Query</Link>
+      <Link to="/login" className="btn">Moderators</Link>
 
     </>
   );
@@ -45,6 +48,8 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/explore" element={<ExplorerPage />} />
         <Route path="/query" element={<QueryRoute />} />
+        <Route path="/login" element={<><Link to="/" className="back">← Home</Link><Login /></>} />
+        <Route path="/moderators" element={<><Link to="/" className="back">← Home</Link><Moderators /></>} />
       </Routes>
     </main>
   );
