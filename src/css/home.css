@@ -1,0 +1,15 @@
+.stage { min-height: 100vh; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; padding: 2rem 0; box-sizing: border-box; }
+.stage svg { width: min(90vw, 1000px); height: auto; }
+
+.btn {
+  background: #E10600; color: #fff; text-decoration: none;
+  padding: 0.75rem 2rem; font-family: 'Titillium Web', sans-serif;
+  font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+}
+.btn:hover { background: #ff1e14; }
+
+.back {
+  align-self: flex-start; margin-left: 2rem; color: #949498;
+  text-decoration: none; font-family: 'Titillium Web', sans-serif;
+}
+.back:hover { color: #E10600; }
