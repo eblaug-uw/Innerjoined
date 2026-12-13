@@ -1,4 +1,14 @@
-html, body, #root { margin: 0; min-height: 100%; background: #15151E; }
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background: #15151e;
+}
 
-.error { color: #E10600; }
-.muted { color: #949498; }
+.error {
+  color: #e10600;
+}
+.muted {
+  color: #949498;
+}

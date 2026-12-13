@@ -18,9 +18,9 @@ npm run dev
 
 ## Scripts
 
-| Command           | What it does                              |
-| ----------------- | ----------------------------------------- |
-| `npm run dev`     | Start the local dev server                |
-| `npm run build`   | Build for production into `dist/`         |
-| `npm run preview` | Serve the production build locally        |
-| `npm run lint`    | Check code with ESLint                    |
+| Command           | What it does                       |
+| ----------------- | ---------------------------------- |
+| `npm run dev`     | Start the local dev server         |
+| `npm run build`   | Build for production into `dist/`  |
+| `npm run preview` | Serve the production build locally |
+| `npm run lint`    | Check code with ESLint             |

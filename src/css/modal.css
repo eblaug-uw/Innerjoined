@@ -1,10 +1,64 @@
-.modal-backdrop { position: fixed; inset: 0; z-index: 20; background: rgba(0, 0, 0, 0.65); display: flex; align-items: center; justify-content: center; }
-.modal { width: min(90vw, 460px); background: #1F1F27; border: 2px solid #E10600; border-radius: 8px; padding: 1.5rem; color: #fff; font-family: 'Titillium Web', sans-serif; }
-.modal h3 { margin: 0 0 0.5rem; text-transform: uppercase; letter-spacing: 0.05em; }
-.modal ul { margin: 0.5rem 0; padding-left: 1.25rem; }
-.card-actions button.danger { background: #E10600; border-color: #E10600; }
-.card-actions button.danger:hover { background: #ff1e14; }
-.modal button.link { background: none; border: none; color: #E10600; cursor: pointer; font: inherit; text-decoration: underline; padding: 0 0.25rem; }
-.filter-bar { display: flex; align-items: center; gap: 0.75rem; padding: 0.4rem 0.9rem; border: 1px solid #E10600; border-radius: 999px; color: #fff; font-family: 'Titillium Web', sans-serif; font-size: 0.85rem; }
-.filter-bar button { background: none; border: none; color: #949498; cursor: pointer; font-size: 0.9rem; }
-.filter-bar button:hover { color: #E10600; }
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal {
+  width: min(90vw, 460px);
+  background: #1f1f27;
+  border: 2px solid #e10600;
+  border-radius: 8px;
+  padding: 1.5rem;
+  color: #fff;
+  font-family: "Titillium Web", sans-serif;
+}
+.modal h3 {
+  margin: 0 0 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.modal ul {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+}
+.card-actions button.danger {
+  background: #e10600;
+  border-color: #e10600;
+}
+.card-actions button.danger:hover {
+  background: #ff1e14;
+}
+.modal button.link {
+  background: none;
+  border: none;
+  color: #e10600;
+  cursor: pointer;
+  font: inherit;
+  text-decoration: underline;
+  padding: 0 0.25rem;
+}
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #e10600;
+  border-radius: 999px;
+  color: #fff;
+  font-family: "Titillium Web", sans-serif;
+  font-size: 0.85rem;
+}
+.filter-bar button {
+  background: none;
+  border: none;
+  color: #949498;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.filter-bar button:hover {
+  color: #e10600;
+}
