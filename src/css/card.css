@@ -11,3 +11,5 @@
 .card-actions button { background: transparent; color: #fff; border: 1px solid #38383F; border-radius: 4px; padding: 0.5rem 1.25rem; font-family: inherit; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; cursor: pointer; }
 .card-actions button[type="submit"] { background: #E10600; border-color: #E10600; }
 .card-actions button[type="submit"]:hover { background: #ff1e14; }
+.card .card-actions button.danger { margin-right: auto; background: transparent; color: #E10600; border-color: #E10600; }
+.card .card-actions button.danger:hover { background: #E10600; color: #fff; }

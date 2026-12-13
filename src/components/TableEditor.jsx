@@ -176,7 +176,7 @@ async function remove(row) {
 async function confirmDelete() {
   const { row } = pending;
   setPending(null);
-  await run(supabase.from(name).delete().match(keyOf(table, row)));
+  if (await run(supabase.from(name).delete().match(keyOf(table, row)))) reset();
 }
 
 
@@ -223,9 +223,13 @@ function reset() {
       )}
       {!loading && (<>
             <Card title={editing ? 'Edit row' : `Add to ${table.label}`} onSubmit={editing ? save : create}
-        actions={<>
-          <button type="button" onClick={reset}>{editing ? 'Close' : 'Clear'}</button>
-          <button type="submit">{editing ? 'Update' : 'Add'}</button>
+        actions={editing ? <>
+          <button type="button" className="danger" onClick={() => remove(editing)}>Delete</button>
+          <button type="button" onClick={reset}>Close</button>
+          <button type="submit">Update</button>
+        </> : <>
+          <button type="button" onClick={reset}>Clear</button>
+          <button type="submit">Add</button>
         </>}>
         <div className="card-grid">
           {table.columns.map((c) => {
@@ -254,19 +258,15 @@ function reset() {
       </div>
            <div className="table-wrap"><table className="data-table">
   <thead>
-        <tr>{table.columns.map((c) => <th key={c}>{pretty(c)}</th>)}<th /></tr>
+      <tr>{table.columns.map((c) => <th key={c}>{pretty(c)}</th>)}</tr>
   </thead>
   <tbody>
 {rows.map((row) => {
   const id = JSON.stringify(keyOf(table, row));
   const isEditing = editing && id === JSON.stringify(keyOf(table, editing));
   return (
-    <tr key={id} className={isEditing ? 'editing' : ''}>
+        <tr key={id} className={isEditing ? 'editing' : ''} onClick={() => startEdit(row)}>
       {table.columns.map((c) => <td key={c}>{show(row[c])}</td>)}
-      <td>
-        <button onClick={() => startEdit(row)}>Edit</button>
-        <button onClick={() => remove(row)}>Delete</button>
-      </td>
     </tr>
   );
 })}     
