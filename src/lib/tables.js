@@ -97,7 +97,7 @@ export const TABLES = [
       grand_prix_id: { ref: 'grand_prix', required: true },
       vehicle_id: { ref: 'vehicle', required: true },
       fastest_lap: { interval: true },
-      total_time: { interval: true },
+            total_time: { interval: true, max: '4:30:00' },
       laps_completed: { type: 'number', min: 0, max: 200, required: true },
       grid_position: { type: 'number', min: 0, max: 40 },
       finish_position: { type: 'number', min: 1, max: 40 },
