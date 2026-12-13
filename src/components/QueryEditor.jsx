@@ -172,7 +172,7 @@ async function fetchAll({ name, key }) {
 function show(v) {
   if (v === null || v === undefined) return 'NULL';
   if (v instanceof Date) return v.toISOString().slice(0, 10);
-  if (typeof v === 'object') return JSON.stringify(v);
+    if (v instanceof Object) return JSON.stringify(v);
   return String(v);
 }
 
