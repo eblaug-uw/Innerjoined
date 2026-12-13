@@ -33733,4 +33733,3 @@ begin
 end $$;
 
 COMMIT;
-COMMIT;
