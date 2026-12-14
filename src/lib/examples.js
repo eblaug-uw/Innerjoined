@@ -24,6 +24,18 @@ WHERE V.team_id = @team_id;`,
       "Calculate the total number of laps completed by a team (using @team_id) by summing the laps completed by drivers employed by the team during their respective races. This is used to retrieve the total laps completed in the team view.",
   },
   {
+    id: "driver-races",
+    kind: "Simple",
+    title: "Driver Races With Results",
+    param: { name: "driver_id", label: "Driver", table: "driver", order: "last_name" },
+    sql: `SELECT G.*, R.fastest_lap, R.laps_completed, R.grid_position, R.finish_position
+          FROM grand_prix G JOIN grand_prix_result R ON G.grand_prix_id = R.grand_prix_id
+          WHERE R.driver_id = @driver_id
+          ORDER BY grand_prix_id;
+          `,
+    purpose: "Select the races, lap information, and placement information of the selected driver (specified by @driver_id)."
+  },
+  {
     id: "vehicle-engine",
     kind: "Simple",
     title: "Vehicle Engine Supplier",
@@ -149,4 +161,19 @@ ORDER BY S.year;`,
     purpose:
       "Displays all season information for seasons in which the selected team (identified by @team_id) participated through a hired driver competing in a Grand Prix. This is utilized in the related seasons table within the team view.",
   },
+  {
+    id: "driver-fastest-circuits",
+    kind: "Complex",
+    title: "Team Seasons",
+    param: { name: "driver_id", label: "Driver", table: "driver", order: "last_name" },
+    sql:
+      `SELECT MAX(R.fastest_lap) AS "fastest_lap", G.name AS "grand prix name", G.date, C.*
+      FROM driver D JOIN grand_prix_result R ON D.driver_id = R.driver_id JOIN grand_prix G ON R.grand_prix_id = G.grand_prix_id JOIN circuit C ON G.circuit_id = C.circuit_id
+      WHERE D.driver_id = @driver_id AND R.fastest_lap IS NOT NULL
+      GROUP BY C.circuit_id, R.fastest_lap, G.name, G.date
+      ORDER BY R.fastest_lap ASC
+      LIMIT 30;
+      `,
+    purpose: "Select the top 30 fastest laps, the date of the race, and the circuit information for the selected driver (specified by @driver_id)"
+  }
 ];
