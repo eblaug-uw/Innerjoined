@@ -1,4 +1,13 @@
-import { Routes, Route, Link } from "react-router";
+import { useEffect, useState } from "react";
+import {
+  Routes,
+  Route,
+  Link,
+  NavLink,
+  Outlet,
+  useNavigate,
+} from "react-router";
+import { supabase } from "./lib/supabase";
 import DataExplorer from "./components/DataExplorer";
 import QueryEditor from "./components/QueryEditor";
 import Login from "./pages/Login";
@@ -40,24 +49,52 @@ function Home() {
   );
 }
 
-function ExplorerPage() {
+function NavBar() {
+  const [session, setSession] = useState(null);
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    supabase.auth.getSession().then(({ data }) => setSession(data.session));
+
+    const { data } = supabase.auth.onAuthStateChange((_e, s) => setSession(s));
+
+    return () => data.subscription.unsubscribe();
+  }, []);
+
+  async function signOut() {
+    navigate("/");
+    await supabase.auth.signOut();
+  }
+
   return (
-    <>
-      <Link to="/" className="back">
-        ← Home
+    <nav className="navbar">
+      <Link to="/" className="navbar-brand">
+        Innerjoined
       </Link>
-      <DataExplorer />
-    </>
+      <div className="navbar-links">
+        <NavLink to="/explore">Data Explorer</NavLink>
+        <NavLink to="/query">Query</NavLink>
+        <NavLink to="/moderators">Moderators</NavLink>
+        {session && (
+          <button
+            type="button"
+            className="navbar-signout"
+            title={session.user.email}
+            onClick={signOut}
+          >
+            Sign out
+          </button>
+        )}
+      </div>
+    </nav>
   );
 }
 
-function QueryRoute() {
+function Layout() {
   return (
     <>
-      <Link to="/" className="back">
-        ← Home
-      </Link>
-      <QueryEditor />
+      <NavBar />
+      <Outlet />
     </>
   );
 }
@@ -66,31 +103,13 @@ export default function App() {
   return (
     <main className="stage">
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/explore" element={<ExplorerPage />} />
-        <Route path="/query" element={<QueryRoute />} />
-        <Route
-          path="/login"
-          element={
-            <>
-              <Link to="/" className="back">
-                ← Home
-              </Link>
-              <Login />
-            </>
-          }
-        />
-        <Route
-          path="/moderators"
-          element={
-            <>
-              <Link to="/" className="back">
-                ← Home
-              </Link>
-              <Moderators />
-            </>
-          }
-        />
+        <Route element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="/explore" element={<DataExplorer />} />
+          <Route path="/query" element={<QueryEditor />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/moderators" element={<Moderators />} />
+        </Route>
       </Routes>
     </main>
   );

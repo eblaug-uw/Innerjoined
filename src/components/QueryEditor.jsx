@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import { PGlite } from "@electric-sql/pglite";
 import { supabase } from "../lib/supabase";
 
-
 const SCHEMA = `
 CREATE TABLE season (
   year INTEGER, start_date DATE, end_date DATE, points_system VARCHAR(256)
@@ -137,7 +136,6 @@ ALTER TABLE grand_prix_result ADD CONSTRAINT grand_prix_result_vehicle_fk
   FOREIGN KEY (vehicle_id) REFERENCES vehicle(vehicle_id) ON DELETE RESTRICT;
 `;
 
-
 const TABLES = [
   { name: "season", key: ["year"] },
   { name: "circuit", key: ["circuit_id"] },
@@ -152,7 +150,6 @@ const TABLES = [
 
 const PAGE_SIZE = 1000;
 const SHOW_MAX = 500;
-
 
 async function fetchAll({ name, key }) {
   let all = [];
@@ -174,7 +171,6 @@ async function fetchAll({ name, key }) {
     from += PAGE_SIZE;
   }
 }
-
 
 function show(v) {
   if (v === null || v === undefined) return "NULL";
