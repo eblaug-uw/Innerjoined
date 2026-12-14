@@ -81,3 +81,19 @@
 .row-detail dd {
   margin: 0;
 }
+
+.modal .link {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #e10600;
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+}
+.modal .link:hover {
+  text-decoration: underline;
+}

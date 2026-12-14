@@ -53,7 +53,7 @@ ALTER TABLE season ALTER COLUMN start_date    SET NOT NULL;
 ALTER TABLE season ALTER COLUMN end_date      SET NOT NULL;
 ALTER TABLE season ALTER COLUMN points_system SET NOT NULL;
 ALTER TABLE season ADD CONSTRAINT season_year_chk  CHECK (year >= 1950);
-ALTER TABLE season ADD CONSTRAINT season_start_end_year_chk CHECK(EXTRACT(year FROM start_date) = year AND EXTRACT(year FROM end_date) = year)
+ALTER TABLE season ADD CONSTRAINT season_start_end_year_chk CHECK(EXTRACT(year FROM start_date) = year AND EXTRACT(year FROM end_date) = year);
 ALTER TABLE season ADD CONSTRAINT season_start_date_chk  	CHECK (start_date >= '1950-01-01');
 ALTER TABLE season ADD CONSTRAINT season_dates_chk CHECK (end_date > start_date);
 
