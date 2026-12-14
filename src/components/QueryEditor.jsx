@@ -143,7 +143,7 @@ export default function QueryEditor() {
             {status}
           </span>
           <button onClick={() => run()} disabled={!db}>
-            Run ⌘↵
+            Run ↵
           </button>
         </div>
       </div>
@@ -198,6 +198,7 @@ export default function QueryEditor() {
           </p>
         )}
       </div>
+      <div className="floor-trim" />
     </section>
   );
 }

@@ -12,40 +12,18 @@ import DataExplorer from "./components/DataExplorer";
 import QueryEditor from "./components/QueryEditor";
 import Login from "./pages/Login";
 import Moderators from "./pages/Moderators";
+import Examples from "./pages/Examples";
 
-const F1_RED = "#E10600";
+const SLIDES_URL =
+  "https://docs.google.com/presentation/d/e/2PACX-1vQOAnzrh5f3W_nDzZ0BfA0jo62TPyblggbrBQQrailk6Xdmk_-sR2t0mEgG9vCIivpnsEZkvnQtSpwK/pubembed?start=false&loop=false&delayms=3000";
 
 function Home() {
   return (
-    <>
-      <svg
-        viewBox="0 0 800 400"
-        role="img"
-        aria-label="Team Innerjoined, CSS 475, Project coming soon"
-      >
-        <g
-          fill={F1_RED}
-          textAnchor="middle"
-          fontFamily="'Titillium Web', sans-serif"
-        >
-          <text x="400" y="150" fontSize="72" fontWeight="900">
-            Team Innerjoined
-          </text>
-          <text x="400" y="230" fontSize="40" fontWeight="600">
-            CSS 475
-          </text>
-        </g>
-      </svg>
-      <Link to="/explore" className="btn">
-        Data Explorer
-      </Link>
-      <Link to="/query" className="btn">
-        Query
-      </Link>
-      <Link to="/login" className="btn">
-        Moderators
-      </Link>
-    </>
+    <div className="home">
+      <div className="slides">
+        <iframe src={SLIDES_URL} title="Project presentation" allowFullScreen />
+      </div>
+    </div>
   );
 }
 
@@ -69,11 +47,12 @@ function NavBar() {
   return (
     <nav className="navbar">
       <Link to="/" className="navbar-brand">
-        Innerjoined
+        Innerjoined - CSS 475
       </Link>
       <div className="navbar-links">
         <NavLink to="/explore">Data Explorer</NavLink>
-        <NavLink to="/query">Query</NavLink>
+        <NavLink to="/examples">Example Queries</NavLink>
+        <NavLink to="/query">SQL Sandbox</NavLink>
         <NavLink to="/moderators">Moderators</NavLink>
         {session && (
           <button
@@ -107,6 +86,8 @@ export default function App() {
           <Route index element={<Home />} />
           <Route path="/explore" element={<DataExplorer />} />
           <Route path="/query" element={<QueryEditor />} />
+          <Route path="/examples" element={<Examples />} />
+          <Route path="/examples/:id" element={<Examples />} />
           <Route path="/login" element={<Login />} />
           <Route path="/moderators" element={<Moderators />} />
         </Route>
