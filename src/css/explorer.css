@@ -3,7 +3,9 @@
   flex-direction: column;
   align-items: center;
   gap: 1rem;
-  width: min(95vw, 900px);
+    width: fit-content;
+  min-width: min(95vw, 720px);
+  max-width: 95vw;
 }
 
 .tabs {
@@ -42,22 +44,130 @@
   color: #fff;
   border-bottom-color: #e10600;
 }
-
+.tabs button:disabled {
+  cursor: default;
+}
 .pager {
   display: flex;
   gap: 1rem;
   align-items: center;
   justify-content: center;
-  margin: 1rem 0;
+  margin: 0.5rem 0 1rem;
 }
 .pager button {
   background: transparent;
   color: #fff;
   border: 1px solid #38383f;
+  border-radius: 4px;
   padding: 0.4rem 1rem;
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
   cursor: pointer;
 }
+.pager button:hover:not(:disabled) {
+  border-color: #e10600;
+  color: #e10600;
+}
 .pager button:disabled {
-  opacity: 0.4;
+  opacity: 0.35;
   cursor: default;
+}
+
+.combo {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+.combo input {
+  width: 100%;
+  box-sizing: border-box;
+}
+.combo-list {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  right: 0;
+  z-index: 10;
+  max-height: 14rem;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.25rem 0;
+  list-style: none;
+  background: #15151e;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 0.9rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.combo-list li {
+  padding: 0.35rem 0.6rem;
+  cursor: pointer;
+}
+.combo-list li:hover {
+  background: #24242e;
+}
+.filter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.filter-row {
+  display: grid;
+  grid-template-columns: 12rem 5rem 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+}
+.filter-row > select:last-of-type:not(:nth-child(2)) {
+  min-width: 0;
+}
+.filter-remove {
+  background: transparent;
+  color: #949498;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0 0.4rem;
+}
+.filter-remove:hover {
+  color: #e10600;
+}
+.card .card-actions .filter-add {
+  margin-right: auto;
+}
+.table-bar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Titillium Web", sans-serif;
+  font-size: 0.85rem;
+}
+.page-size {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #949498;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.page-size select {
+  background: #15151e;
+  color: #fff;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  padding: 0.3rem 0.5rem;
+  font: inherit;
+  font-size: 0.85rem;
+  text-transform: none;
+  cursor: pointer;
+}
+.page-size select:focus {
+  outline: none;
+  border-color: #e10600;
 }

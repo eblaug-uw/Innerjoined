@@ -3,6 +3,8 @@
   overflow-x: auto;
   border: 1px solid #38383f;
   border-radius: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: #38383f transparent;
 }
 
 .data-table {
@@ -10,20 +12,20 @@
   border-collapse: collapse;
   color: #fff;
   font-family: "Titillium Web", sans-serif;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
 }
 .data-table th {
   background: #e10600;
   text-align: left;
-  padding: 0.6rem 1rem;
-  font-size: 0.75rem;
+  padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   white-space: nowrap;
 }
 .data-table td {
-  padding: 0.55rem 1rem;
-  border-bottom: 1px solid #2a2a33;
+  padding: 0.4rem 0.75rem;
+    border-bottom: 1px solid #2a2a33;
   white-space: nowrap;
 }
 .data-table tbody tr:nth-child(even) td {
@@ -42,7 +44,7 @@
   box-shadow: inset 3px 0 0 #e10600;
 }
 
-.data-table tbody tr {
+.data-table.clickable tbody tr {
   cursor: pointer;
 }
 .card .card-actions button.danger {

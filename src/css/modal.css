@@ -62,3 +62,22 @@
 .filter-bar button:hover {
   color: #e10600;
 }
+.row-detail {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.35rem 1rem;
+  margin: 0 0 1rem;
+}
+.row-detail div {
+  display: contents;
+}
+.row-detail dt {
+  color: #949498;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  align-self: center;
+}
+.row-detail dd {
+  margin: 0;
+}

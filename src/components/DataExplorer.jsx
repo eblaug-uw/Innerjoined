@@ -1,132 +1,266 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
-
-const SOURCES = [
-  { id: "season", label: "Seasons", key: ["year"] },
-  { id: "circuit", label: "Circuits", key: ["circuit_id"] },
-  { id: "team", label: "Teams", key: ["team_id"] },
-  { id: "driver", label: "Drivers", key: ["driver_id"] },
-  { id: "grand_prix", label: "Races", key: ["grand_prix_id"] },
-  { id: "vehicle", label: "Vehicles", key: ["vehicle_id"] },
-  {
-    id: "employ",
-    label: "Contracts",
-    key: ["team_id", "driver_id", "start_date"],
-  },
-  { id: "engine_supplier", label: "Engines", key: ["team_id", "year"] },
-  {
-    id: "grand_prix_result",
-    label: "Results",
-    key: ["grand_prix_id", "driver_id"],
-  },
-];
-
-const PAGE_SIZE = 1000;
+import { REFS, TABLES } from "../lib/tables";
+import { loadDistinct, loadOptions, pretty, show } from "../lib/fields";
+import { applyFilters, blankFilter } from "../lib/filters";
+import FilterPanel from "./FilterPanel";
+import Modal from "./Modal";
+import { Pager, TableBar } from "./Paging";
 
 export default function DataExplorer() {
-  const [source, setSource] = useState("season");
+  const [name, setName] = useState("season");
   const [rows, setRows] = useState([]);
+  const [total, setTotal] = useState(0);
+  const [page, setPage] = useState(0);
+  const [pageSize, setPageSize] = useState(100);
   const [error, setError] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [page, setPage] = useState(0);
-  const [total, setTotal] = useState(0);
+  const [filters, setFilters] = useState([]);
+  const [options, setOptions] = useState({});
+  const [values, setValues] = useState({});
+    const [detail, setDetail] = useState(null);
+  const table = TABLES.find((t) => t.name === name);
+  const lastPage = Math.max(0, Math.ceil(total / pageSize) - 1);
 
-  function choose(id) {
-    setSource(id);
+  function choose(n) {
+    setName(n);
     setPage(0);
-    setLoading(true);
+    setFilters([]);
+    setRows([]);
+    setTotal(0);
     setError(null);
+    setLoading(true);
   }
 
-  function goTo(p) {
+  function changeFilters(f) {
+    setFilters(f);
+    setPage(0);
+    setLoading(true);
+  }
+
+  function turnPage(p) {
     setPage(p);
     setLoading(true);
   }
 
-  useEffect(() => {
-    let ignore = false;
-    const from = page * PAGE_SIZE;
-    const to = from + PAGE_SIZE - 1;
+  function changeSize(n) {
+    setPageSize(n);
+    setPage(0);
+    setLoading(true);
+  }
 
-    let query = supabase.from(source).select("*", { count: "exact" });
+  
+  async function openRow(row) {
+    const uses = [];
 
-    for (const col of SOURCES.find((s) => s.id === source).key) {
-      query = query.order(col);
+    if (REFS[name]) {
+      const id = row[REFS[name].key];
+
+      const checks = TABLES.flatMap((t) =>
+        Object.entries(t.fields ?? {}).flatMap(([col, r]) =>
+          r.ref === name ? [{ t, col }] : [],
+        ),
+      );
+
+      const results = await Promise.all(
+        checks.map(({ t, col }) =>
+          supabase
+            .from(t.name)
+            .select("*", { count: "exact", head: true })
+            .eq(col, id),
+        ),
+      );
+
+      checks.forEach(({ t, col }, i) => {
+        if (results[i].count)
+          uses.push({
+            table: t.name,
+            col,
+            value: id,
+            text: `${results[i].count} ${t.label.toLowerCase()}`,
+          });
+      });
     }
 
-    query.range(from, to).then(({ data, error, count }) => {
-      if (ignore) return;
+    setDetail({ row, uses });
+  }
 
-      if (error) setError(error.message);
-      else {
-        setRows(data);
-        setTotal(count);
-      }
+  // Jump to another table, filtered to the linked rows
+  function viewLinked(tableName, col, value) {
+    const t = TABLES.find((t) => t.name === tableName);
 
-      setLoading(false);
-    });
+    setDetail(null);
+    choose(tableName);
+    setFilters([{ ...blankFilter(t, col), op: "eq", value: String(value) }]);
+  }
+
+  useEffect(() => {
+    loadOptions(name)
+      .then(setOptions)
+      .catch((e) => setError(e.message));
+  }, [name]);
+
+  useEffect(() => {
+    loadDistinct(name)
+      .then(setValues)
+      .catch((e) => setError(e.message));
+  }, [name]);
+
+  useEffect(() => {
+    let ignore = false;
+    const t = TABLES.find((t) => t.name === name);
+    let q = supabase.from(name).select("*", { count: "exact" });
+
+    for (const k of t.key) q = q.order(k);
+
+    q = applyFilters(q, filters);
+
+    q.range(page * pageSize, page * pageSize + pageSize - 1).then(
+      ({ data, error, count }) => {
+        if (ignore) return;
+
+        if (error) {
+          setError(error.message);
+          setRows([]);
+        } else {
+          setError(null);
+          setRows(data);
+          setTotal(count);
+        }
+
+        setLoading(false);
+      },
+    );
+
     return () => {
       ignore = true;
     };
-  }, [source, page]);
-
-  const columns = rows.length ? Object.keys(rows[0]) : [];
-  const lastPage = Math.max(0, Math.ceil(total / PAGE_SIZE) - 1);
+  }, [name, page, pageSize, filters]);
 
   return (
     <section className="explorer">
       <nav className="tabs">
-        {SOURCES.map((s) => (
+        {TABLES.map((t) => (
           <button
-            key={s.id}
-            className={s.id === source ? "active" : ""}
-            onClick={() => choose(s.id)}
+            key={t.name}
+            className={t.name === name ? "active" : ""}
+            disabled={t.name === name}
+            onClick={() => choose(t.name)}
           >
-            {s.label}
+            {t.label}
           </button>
         ))}
       </nav>
 
-      {total > PAGE_SIZE && (
-        <div className="pager">
-          <button disabled={page === 0} onClick={() => goTo(page - 1)}>
-            Prev
-          </button>
-          <span className="muted">
-            {page * PAGE_SIZE + 1}–{Math.min((page + 1) * PAGE_SIZE, total)} of{" "}
-            {total}
-          </span>
-          <button disabled={page === lastPage} onClick={() => goTo(page + 1)}>
-            Next
-          </button>
+      <FilterPanel
+        key={name}
+        table={table}
+        options={options}
+        values={values}
+        filters={filters}
+        onChange={changeFilters}
+      />
+
+      {error && <p className="error">Error: {error}</p>}
+
+      <TableBar
+        total={total}
+        active={filters.length}
+        pageSize={pageSize}
+        onPageSize={changeSize}
+      />
+
+      {loading ? (
+        <div className="loading-screen">
+          <div className="spinner" />
+          <p>Loading {table.label}…</p>
+        </div>
+      ) : rows.length === 0 ? (
+        <p className="muted">No matching rows.</p>
+      ) : (
+        <div className="table-wrap">
+          <table className="data-table clickable">            <thead>
+              <tr>
+                {table.columns.map((c) => (
+                  <th key={c}>{pretty(c)}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((row) => (
+                              <tr
+                  key={table.key.map((k) => row[k]).join("|")}
+                  onClick={() => openRow(row)}
+                >
+                  {table.columns.map((c) => (
+                    <td key={c}>{show(row[c])}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       )}
 
-      {error && <p className="error">Error: {error}</p>}
-      {loading && <p className="muted">Loading…</p>}
-      {!loading && !error && rows.length === 0 && (
-        <p className="muted">No rows.</p>
-      )}
+      {!loading && <Pager page={page} lastPage={lastPage} onPage={turnPage} />}
 
-      {!loading && !error && rows.length > 0 && (
-        <table className="data-table">
-          <thead>
-            <tr>
-              {columns.map((c) => (
-                <th key={c}>{c}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((row, i) => (
-              <tr key={i}>
-                {columns.map((c) => (
-                  <td key={c}>{row[c]}</td>
+      {detail && (
+        <Modal
+          title={`${table.label} row`}
+          onClose={() => setDetail(null)}
+          actions={<button onClick={() => setDetail(null)}>Close</button>}
+        >
+          <dl className="row-detail">
+            {table.columns.map((c) => {
+              const ref = table.fields?.[c]?.ref;
+              const v = detail.row[c];
+
+              const label = options[c]?.find(
+                ([o]) => String(o) === String(v),
+              )?.[1];
+
+              return (
+                <div key={c}>
+                  <dt>{pretty(c)}</dt>
+                  <dd>
+                    {label ?? show(v)}
+                    {ref && v != null && (
+                      <button
+                        type="button"
+                        className="link"
+                        onClick={() => viewLinked(ref, REFS[ref].key, v)}
+                      >
+                        View
+                      </button>
+                    )}
+                  </dd>
+                </div>
+              );
+            })}
+          </dl>
+          {detail.uses.length > 0 && (
+            <>
+              <p>Linked from:</p>
+              <ul>
+                {detail.uses.map((u) => (
+                  <li key={`${u.table}.${u.col}`}>
+                    {u.text}{" "}
+                    <button
+                      type="button"
+                      className="link"
+                      onClick={() => viewLinked(u.table, u.col, u.value)}
+                    >
+                      View
+                    </button>
+                  </li>
                 ))}
-              </tr>
-            ))}
-          </tbody>
-        </table>
+              </ul>
+            </>
+          )}
+          {REFS[name] && detail.uses.length === 0 && (
+            <p className="muted">Nothing else links to this row.</p>
+          )}
+        </Modal>
       )}
     </section>
   );
