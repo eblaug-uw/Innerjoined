@@ -1,0 +1,98 @@
+.schema-panel {
+  overflow-y: auto;
+  background: #1f1f27;
+  border-right: 1px solid #38383f;
+  padding: 1rem;
+  font-family: "Titillium Web", sans-serif;
+  font-size: 0.85rem;
+  color: #fff;
+}
+.schema-panel h3 {
+  margin: 0 0 0.75rem;
+  color: #949498;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.schema-panel ul {
+  list-style: none;
+  margin: 0.1rem 0 0.5rem;
+  padding: 0 0 0 1.2rem;
+}
+.schema-panel li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.schema-name,
+.schema-col {
+  all: unset;
+  cursor: pointer;
+}
+.schema-name {
+  display: flex;
+  gap: 0.4rem;
+  width: 100%;
+  padding: 0.2rem 0;
+  font-weight: 600;
+}
+.schema-name span {
+  width: 0.8rem;
+  color: #949498;
+}
+.schema-col {
+  padding: 0.1rem 0;
+  color: #d0d0d2;
+}
+.schema-name:hover,
+.schema-col:hover {
+  color: #e10600;
+}
+.schema-type {
+  color: #949498;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.pk {
+  margin-right: 0.3rem;
+  color: #e10600;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+.fk {
+  margin-right: 0.3rem;
+  color: #4da3ff;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+.schema-panel h4 {
+  margin: 0.6rem 0 0.3rem 1.2rem;
+  color: #949498;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.schema-panel .schema-rules li {
+  display: grid;
+  grid-template-columns: 3.4rem 1fr;
+  align-items: start;
+  padding: 0.2rem 0;
+  color: #d0d0d2;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+.schema-panel .schema-rules li > code:only-child {
+  grid-column: 1 / -1;
+}
+.schema-rules code {
+  font-family: ui-monospace, Menlo, monospace;
+  word-break: break-word;
+}
+.kind {
+  color: #949498;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
