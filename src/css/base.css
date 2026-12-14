@@ -1,3 +1,7 @@
+:root {
+  --navbar-height: 3.5rem;
+  --floor-height: 0.75rem;
+}
 html,
 body,
 #root {
@@ -11,4 +15,15 @@ body,
 }
 .muted {
   color: #949498;
+}
+.floor-trim {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  box-sizing: border-box;
+  height: var(--floor-height);
+  background: #15151e;
+  border-top: 1px solid #38383f;
 }
