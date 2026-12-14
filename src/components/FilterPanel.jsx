@@ -138,8 +138,9 @@ export default function FilterPanel({
 
   return (
     <>
-      <Card         title={`Filter ${table.label}`}
-                collapsible
+      <Card
+        title={`Filter ${table.label}`}
+        collapsible
         startOpen={false}
         onSubmit={add}
         actions={

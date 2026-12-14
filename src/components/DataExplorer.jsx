@@ -18,7 +18,7 @@ export default function DataExplorer() {
   const [filters, setFilters] = useState([]);
   const [options, setOptions] = useState({});
   const [values, setValues] = useState({});
-    const [detail, setDetail] = useState(null);
+  const [detail, setDetail] = useState(null);
   const table = TABLES.find((t) => t.name === name);
   const lastPage = Math.max(0, Math.ceil(total / pageSize) - 1);
 
@@ -49,7 +49,6 @@ export default function DataExplorer() {
     setLoading(true);
   }
 
-  
   async function openRow(row) {
     const uses = [];
 
@@ -179,7 +178,9 @@ export default function DataExplorer() {
         <p className="muted">No matching rows.</p>
       ) : (
         <div className="table-wrap">
-          <table className="data-table clickable">            <thead>
+          <table className="data-table clickable">
+            {" "}
+            <thead>
               <tr>
                 {table.columns.map((c) => (
                   <th key={c}>{pretty(c)}</th>
@@ -188,7 +189,7 @@ export default function DataExplorer() {
             </thead>
             <tbody>
               {rows.map((row) => (
-                              <tr
+                <tr
                   key={table.key.map((k) => row[k]).join("|")}
                   onClick={() => openRow(row)}
                 >

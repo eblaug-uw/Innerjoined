@@ -18,14 +18,14 @@
   background: #e10600;
   text-align: left;
   padding: 0.5rem 0.75rem;
-    font-size: 0.75rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   white-space: nowrap;
 }
 .data-table td {
   padding: 0.4rem 0.75rem;
-    border-bottom: 1px solid #2a2a33;
+  border-bottom: 1px solid #2a2a33;
   white-space: nowrap;
 }
 .data-table tbody tr:nth-child(even) td {

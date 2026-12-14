@@ -33,4 +33,4 @@ export default function Card({
       {open && actions && <div className="card-actions">{actions}</div>}
     </Tag>
   );
-} 
+}
