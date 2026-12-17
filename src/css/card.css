@@ -60,6 +60,9 @@
   outline: none;
   border-color: #e10600;
 }
+.card select {
+  padding-right: 2.25rem;
+}
 .card input:read-only {
   color: #949498;
 }

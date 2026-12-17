@@ -9,7 +9,7 @@ FROM DRIVER D JOIN EMPLOY E ON D.driver_id = E.driver_id
 WHERE E.team_id = @team_id
 ORDER BY D.last_name;`,
     purpose:
-      "Lists drivers, including their start and end dates, who have been employed by the specified team (identified by @team_id). This information is utilized in the related drivers table within the season view.",
+      "Lists drivers, including their start and end dates, who have been employed by the specified team (identified by @team_id). This information is utilized in the related drivers table within the team view.",
   },
   {
     id: "team-laps",
@@ -21,7 +21,24 @@ FROM grand_prix_result R
 JOIN vehicle V ON R.vehicle_id = V.vehicle_id
 WHERE V.team_id = @team_id;`,
     purpose:
-      "Calculate the total number of laps completed by a team (using @team_id) by summing the laps completed by drivers employed by the team during their respective races. This is used to retrieve the total laps completed in the team view.",
+      "Calculates the total number of laps completed by a team, identified by @team_id, by summing the laps completed by all vehicles associated with the team. This function retrieves the aggregate lap count for display in the team view.",
+  },
+  {
+    id: "driver-races",
+    kind: "Simple",
+    title: "Driver Races",
+    param: {
+      name: "driver_id",
+      label: "Driver",
+      table: "driver",
+      order: "last_name, first_name",
+    },
+    sql: `SELECT G.*, R.fastest_lap, R.laps_completed, R.grid_position, R.finish_position
+FROM grand_prix G JOIN grand_prix_result R ON G.grand_prix_id = R.grand_prix_id
+WHERE R.driver_id = @driver_id
+ORDER BY grand_prix_id;`,
+    purpose:
+      "Select the races, lap information, and placement information of the selected driver (specified by @driver_id).",
   },
   {
     id: "vehicle-engine",
@@ -148,5 +165,28 @@ WHERE S.year IN (
 ORDER BY S.year;`,
     purpose:
       "Displays all season information for seasons in which the selected team (identified by @team_id) participated through a hired driver competing in a Grand Prix. This is utilized in the related seasons table within the team view.",
+  },
+  {
+    id: "driver-circuits",
+    kind: "Complex",
+    title: "Driver Fastest Laps by Circuit",
+    param: {
+      name: "driver_id",
+      label: "Driver",
+      table: "driver",
+      order: "last_name, first_name",
+    },
+    sql: `SELECT C.circuit_id, C.name AS circuit, C.country,
+COUNT(*) AS races,
+MIN(R.fastest_lap) AS fastest_lap
+FROM grand_prix_result R
+JOIN grand_prix G ON R.grand_prix_id = G.grand_prix_id
+JOIN circuit C ON G.circuit_id = C.circuit_id
+WHERE R.driver_id = @driver_id AND R.fastest_lap IS NOT NULL
+GROUP BY C.circuit_id
+ORDER BY MIN(R.fastest_lap)
+LIMIT 30;`,
+    purpose:
+      "Shows the selected driver's (identified by @driver_id) fastest lap at each circuit and the number of races with a recorded lap there, fastest first.",
   },
 ];
